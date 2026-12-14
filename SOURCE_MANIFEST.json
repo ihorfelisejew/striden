@@ -35,8 +35,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9690,
-      "sha256": "22728f39d9f8c2d763a4685302e67bec4246116cdc7ab7a3f1d95a374c35fec0"
+      "bytes": 8773,
+      "sha256": "7930ff73c7df6d0d038e62bf71e7f12e94db564caf6819d612147f79ceac7269"
     },
     {
       "path": "README_EN.md",
@@ -943,5 +943,6 @@
       "bytes": 2598,
       "sha256": "a19fad06662976449ceb78e7235e4063a3152a998762deb5f5a04a6176b78f18"
     }
-  ]
+  ],
+  "updated_utc": "2026-12-14T09:46:16.480939+00:00"
 }
