@@ -1,0 +1,53 @@
+[
+  {
+    "step": 123,
+    "epoch": 1.0,
+    "stable_joint_f1": 0.5714285714285714,
+    "fine_joint_f1": 0.36774193548387096,
+    "snapshot": "epochs\\step-123-043fd925b7b8\\adapter",
+    "adapter_sha256": "043fd925b7b8e94c23238e6834be013559cafe1165447bced59ce98fb303586c",
+    "adapter_files": {
+      "adapter_config.json": "9c48194aad8e18f821ea635fa960aeee8b9a90c177322b8eec8a6d6e03b585b6",
+      "adapter_model.safetensors": "69e47019bf6a670c7f4e081bde83bd0c460a3bc7c9db90cf84f0e47b5a7cfcee",
+      "chat_template.jinja": "0ab115e84509e86db2bb05a63edf63778ae7fe624972cdfa982b1e59053d6710",
+      "fewshot_config.json": "40601386bcfc872a7e2fbd3c071c08a336a05b02e0907e9baa7d9f725b30aacf",
+      "README.md": "f1baf5161325145ecec2c635cb5ae9b678b02b32e03aa56e4bdcdaeadf3ca384",
+      "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "tokenizer_config.json": "fdc4880fb4cd074ee859c0f49c8980047fb9b0677f76d5c8480d2cffbf677da9"
+    }
+  },
+  {
+    "step": 246,
+    "epoch": 2.0,
+    "stable_joint_f1": 0.5394736842105263,
+    "fine_joint_f1": 0.39869281045751637,
+    "snapshot": "epochs\\step-246-89eac44bfcc6\\adapter",
+    "adapter_sha256": "89eac44bfcc62a7e5197459c0676771bf86445c62936a83cfcdd6e79695fa5a3",
+    "adapter_files": {
+      "adapter_config.json": "9c48194aad8e18f821ea635fa960aeee8b9a90c177322b8eec8a6d6e03b585b6",
+      "adapter_model.safetensors": "dbe3d45cbdf953f147046f6e5edd925f7955e7fcd83b84229d2858ace206a010",
+      "chat_template.jinja": "0ab115e84509e86db2bb05a63edf63778ae7fe624972cdfa982b1e59053d6710",
+      "fewshot_config.json": "40601386bcfc872a7e2fbd3c071c08a336a05b02e0907e9baa7d9f725b30aacf",
+      "README.md": "f1baf5161325145ecec2c635cb5ae9b678b02b32e03aa56e4bdcdaeadf3ca384",
+      "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "tokenizer_config.json": "fdc4880fb4cd074ee859c0f49c8980047fb9b0677f76d5c8480d2cffbf677da9"
+    }
+  },
+  {
+    "step": 369,
+    "epoch": 3.0,
+    "stable_joint_f1": 0.6072607260726073,
+    "fine_joint_f1": 0.4262295081967213,
+    "snapshot": "epochs\\step-369-54e0d92e5dc1\\adapter",
+    "adapter_sha256": "54e0d92e5dc15bfd3a3d9fd78ed27f753eedfb12979726498e2fe099241bc04b",
+    "adapter_files": {
+      "adapter_config.json": "9c48194aad8e18f821ea635fa960aeee8b9a90c177322b8eec8a6d6e03b585b6",
+      "adapter_model.safetensors": "02c6eac9e3481940d485a4866320689df1f24d700e86dcd4a266db5c7ca8bb1f",
+      "chat_template.jinja": "0ab115e84509e86db2bb05a63edf63778ae7fe624972cdfa982b1e59053d6710",
+      "fewshot_config.json": "40601386bcfc872a7e2fbd3c071c08a336a05b02e0907e9baa7d9f725b30aacf",
+      "README.md": "f1baf5161325145ecec2c635cb5ae9b678b02b32e03aa56e4bdcdaeadf3ca384",
+      "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "tokenizer_config.json": "fdc4880fb4cd074ee859c0f49c8980047fb9b0677f76d5c8480d2cffbf677da9"
+    }
+  }
+]

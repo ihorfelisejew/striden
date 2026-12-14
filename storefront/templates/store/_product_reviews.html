@@ -1,0 +1,35 @@
+<section id="reviews" class="reviews-section">
+  <div class="container">
+    <div class="section-heading"><div><span class="eyebrow">AFTER THE UNBOXING</span><h2>REAL PEOPLE.<br>REAL PERSPECTIVES.</h2></div><div class="review-header-stats"><div class="review-header-rating" aria-label="Average customer star rating" title="Average of {{ product.rating_count }} customer star ratings"><span class="eyebrow">OVERALL PRODUCT RATING</span><div class="overall-score">{% if product.rating != None %}{{ product.rating_display }}<span>/ 5</span>{% else %}<span>No ratings yet</span>{% endif %}</div><span class="rating-stars" aria-hidden="true"><span>★★★★★</span><span style="width:{{ product.rating_percent }}%">★★★★★</span></span></div><div class="review-summary"><strong>{{ product.review_count }}</strong><span>reviews<br>for this product</span></div></div></div>
+    <div class="product-review-grid">
+      {% include 'store/_insights.html' %}
+      <div class="customer-review-column">
+        <details id="review-form" class="review-composer"{% if review_form.errors %} open{% endif %}>
+          <summary><span><strong>Have a story to share?</strong><small>Write a review</small></span><span class="review-compose-toggle" aria-hidden="true">+</span></summary>
+          <form method="post" action="{% url 'store:product' product.slug %}#review-form">
+            {% csrf_token %}
+            <p class="review-form-intro">Tell others what worked for you, and what could be better.</p>
+            {{ review_form.non_field_errors }}
+            <div class="form-field"><label for="{{ review_form.author_name.id_for_label }}">{{ review_form.author_name.label }}</label>{{ review_form.author_name }}{{ review_form.author_name.errors }}</div>
+            <fieldset class="review-rating-field"><legend>Your rating</legend><div class="review-rating-options">{% for radio in review_form.rating %}<label for="{{ radio.id_for_label }}" aria-label="{{ radio.choice_label }} out of 5 stars">{{ radio.tag }}<span>{{ radio.choice_label }} <span aria-hidden="true">★</span></span></label>{% endfor %}</div>{{ review_form.rating.errors }}</fieldset>
+            <div class="form-field"><label for="{{ review_form.text.id_for_label }}">{{ review_form.text.label }}</label>{{ review_form.text }}{{ review_form.text.errors }}</div>
+            <p class="review-form-note">Your name, rating and review will be displayed publicly on this store.</p>
+            <button class="button button-dark" type="submit">Publish review <span aria-hidden="true">↗</span></button>
+          </form>
+        </details>
+        <div class="review-list">
+          <div class="review-list-heading"><h3>Reviews</h3><span>{{ reviews.paginator.count }} review{{ reviews.paginator.count|pluralize }}{% if review_q %} found{% endif %}</span></div>
+          <form class="review-search" method="get" action="#reviews"><input type="search" name="review_q" value="{{ review_q }}" placeholder="Search these reviews…" aria-label="Search customer reviews"><button class="button button-dark" type="submit">Search</button></form>
+          {% for review in reviews %}
+            <article class="review" id="review-{{ review.id }}">
+              {% if review.source == 'website' %}<div class="website-review-meta"><strong>{{ review.author_name }}</strong><time datetime="{{ review.created_at|date:'c' }}">{{ review.created_at|date:'M j, Y' }}</time><span>Posted on STRIDEN</span><span class="review-analysis-state" data-review-status="{{ review.review_pk }}" role="status">{{ review.analysis_label }}</span></div><form class="review-analysis-retry" data-review-retry="{{ review.review_pk }}" method="post" action="{% url 'store:retry_review_analysis' product.slug review.review_pk %}"{% if review.analysis_status != 'failed' %} hidden{% endif %}>{% csrf_token %}<button type="submit">Retry analysis</button></form>{% endif %}
+              {% if review.rating %}<div class="review-rating-line"><span class="review-stars" aria-label="{{ review.rating|floatformat:0 }} out of 5 stars">{% for star in '12345' %}<span class="{% if forloop.counter <= review.rating %}filled{% endif %}" aria-hidden="true">★</span>{% endfor %}</span><span class="review-rating-number">{{ review.rating|floatformat:0 }}/5</span></div>{% endif %}
+              {% if review.text|length > 350 %}<details class="review-text"{% if review.id == request.GET.source_review %} open{% endif %}><summary><span>{{ review.text|truncatechars:350 }}</span><em>Read full review</em></summary><p>{{ review.text|linebreaksbr }}</p></details>{% else %}<p class="review-text">{{ review.text|linebreaksbr }}</p>{% endif %}
+            </article>
+          {% empty %}<p>No reviews match this search.</p>{% endfor %}
+          {% if reviews.has_other_pages %}<nav class="pagination" aria-label="Review pages">{% if reviews.has_previous %}<a href="?page={{ reviews.previous_page_number }}&review_q={{ review_q|urlencode }}#reviews">Previous</a>{% endif %}<span>Page {{ reviews.number }} of {{ reviews.paginator.num_pages }}</span>{% if reviews.has_next %}<a href="?page={{ reviews.next_page_number }}&review_q={{ review_q|urlencode }}#reviews">Next</a>{% endif %}</nav>{% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,12 @@
+# Preserve bytes of hash-bound corpus, original evidence and catalogue exports.
+data/model57/** -text
+configs/aspect_dimensions_v2.json -text
+outputs/model57/** -text
+models/model57/** -text
+storefront/catalog.json -text
+storefront/analysis/*.json -text
+storefront/review_sources/*.json -text
+*.png binary
+*.jpg binary
+*.ttf binary
+/models/model57/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text

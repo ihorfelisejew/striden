@@ -1,0 +1,5014 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "encoder": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "threshold": 0.645,
+    "margin": 0.02,
+    "algorithm": "product-scoped incremental complete-link cosine; exact alias first; dimension, component and facet constraints",
+    "config_sha256": "6d67519263a4fb1bfa305494f2435cb265a0f0b7a4b307c848db51bfa0826495",
+    "model_sha256": "ff63ad2663b71fec262d85e1985e37991a887aae415a193f2e12d124f9f603c3",
+    "registry_code_sha256": "f11286b5921b6328d005a21f228a98ad35b572810d6bbf29fc28a3023afe744b"
+  },
+  "products": {
+    "B09QV98XHT": {
+      "groups": [
+        {
+          "id": "sg-fec9ff1e09f26ef35334",
+          "name": "ball visibility",
+          "members": [
+            "ball visibility"
+          ],
+          "dimensions": [
+            "lighting_visibility"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-731de4dcbf7553dbf025",
+          "name": "delivery condition",
+          "members": [
+            "delivery condition"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-ef3d65f23ad1b4a4c8f8",
+          "name": "air retention",
+          "members": [
+            "air retention"
+          ],
+          "dimensions": [
+            "liquid_containment"
+          ]
+        },
+        {
+          "id": "sg-3c86538e2bfac35c9621",
+          "name": "material integrity",
+          "members": [
+            "material integrity"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        }
+      ]
+    },
+    "B00XA01UQK": {
+      "groups": [
+        {
+          "id": "sg-aef9295fd5f1fcf50038",
+          "name": "wearing comfort",
+          "members": [
+            "wearing comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-e92d4dbaf79d1bb73f79",
+          "name": "cushioning",
+          "members": [
+            "cushioning"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        },
+        {
+          "id": "sg-a18603086e5bdf9df88c",
+          "name": "support",
+          "members": [
+            "support"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        }
+      ]
+    },
+    "B00G44X9D6": {
+      "groups": [
+        {
+          "id": "sg-114613aae5c5bc24a54c",
+          "name": "ease of assembly",
+          "members": [
+            "ease of assembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-cb34baaa6acd0b7f2c59",
+          "name": "sturdiness",
+          "members": [
+            "sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-4d9dd1634542c6a36c7b",
+          "name": "portability",
+          "members": [
+            "portability"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-61cfb3c654bcbc414353",
+          "name": "ease of cleaning",
+          "members": [
+            "ease of cleaning"
+          ],
+          "dimensions": [
+            "hygiene_cleaning"
+          ]
+        },
+        {
+          "id": "sg-0117573e384c0c741049",
+          "name": "space efficiency",
+          "members": [
+            "space efficiency",
+            "storage space efficiency"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "dimensions",
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-38b1eb9ef2d17ed8c591",
+          "name": "exercise versatility",
+          "members": [
+            "exercise versatility"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-606df840bf66d142d141",
+          "name": "exercise suitability",
+          "members": [
+            "exercise suitability"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-60237620704864f11f7f",
+          "name": "operating noise",
+          "members": [
+            "operating noise"
+          ],
+          "dimensions": [
+            "acoustic"
+          ]
+        },
+        {
+          "id": "sg-1104db4af5c825203ee9",
+          "name": "bench stability",
+          "members": [
+            "bench stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-6ad1f11dac4378ce13c1",
+          "name": "bench length",
+          "members": [
+            "bench length"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-c65466216a0d45fe772b",
+          "name": "package completeness",
+          "members": [
+            "package completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-0a62bd400e2032847ead",
+          "name": "delivery timeliness",
+          "members": [
+            "delivery timeliness",
+            "delivery speed"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-0a3d4d9954e2177d6564",
+          "name": "resting comfort",
+          "members": [
+            "resting comfort",
+            "exercise comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-0c18054e1198faf06e32",
+          "name": "user height suitability",
+          "members": [
+            "user height suitability"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-b5f08068c610625cadf4",
+          "name": "user weight suitability",
+          "members": [
+            "user weight suitability"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-b1e79532d5b97c775ed6",
+          "name": "stability",
+          "members": [
+            "stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-e316ddab47c1f1c929f6",
+          "name": "size suitability",
+          "members": [
+            "size suitability"
+          ],
+          "dimensions": [
+            "body_fit",
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-b08c9e29be44eb99c1fc",
+          "name": "padding",
+          "members": [
+            "padding"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        },
+        {
+          "id": "sg-055a148d9a387fcdafe6",
+          "name": "storage convenience",
+          "members": [
+            "storage convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-09c2062beeea45382f61",
+          "name": "packaging condition",
+          "members": [
+            "packaging condition"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-acf8c366804116467c0f",
+          "name": "padding durability",
+          "members": [
+            "padding durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-cdf86630debc9d9868b4",
+          "name": "product stability",
+          "members": [
+            "product stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-d9291d85f25ccf8e5523",
+          "name": "fastening effort",
+          "members": [
+            "fastening effort"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-4e5f41da689a160cc8eb",
+          "name": "folding convenience",
+          "members": [
+            "folding convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-3775173f61da89d8c928",
+          "name": "weld quality",
+          "members": [
+            "weld quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-731de4dcbf7553dbf025",
+          "name": "delivery condition",
+          "members": [
+            "delivery condition"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-2788e76f259153acc5f0",
+          "name": "weld alignment",
+          "members": [
+            "weld alignment"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-504160a559a026617304",
+          "name": "user versatility",
+          "members": [
+            "user versatility"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-edf2a8777d549586142c",
+          "name": "load support",
+          "members": [
+            "load support",
+            "load capacity"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-be5a9aae02f12f0992b8",
+          "name": "material quality",
+          "members": [
+            "material quality"
+          ],
+          "dimensions": [
+            "material_quality"
+          ]
+        },
+        {
+          "id": "sg-0062d9763d50a66aa2d1",
+          "name": "ease of setup",
+          "members": [
+            "ease of setup"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-76e9fed6e8fab9c2dab0",
+          "name": "support frame strength",
+          "members": [
+            "support frame strength"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-26e93d81a9553eabd165",
+          "name": "headroom",
+          "members": [
+            "headroom"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-efa121ece49408b112d3",
+          "name": "weight capacity",
+          "members": [
+            "weight capacity"
+          ],
+          "dimensions": [
+            "equipment_compatibility"
+          ]
+        },
+        {
+          "id": "sg-0ce93760df063ab77221",
+          "name": "exercise effectiveness",
+          "members": [
+            "exercise effectiveness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-5d7c9ac1072ded732ff8",
+          "name": "ease of use",
+          "members": [
+            "ease of use"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-5da815ba2e605edb2e44",
+          "name": "advertised product correspondence",
+          "members": [
+            "advertised product correspondence"
+          ],
+          "dimensions": [
+            "listing_accuracy"
+          ]
+        },
+        {
+          "id": "sg-d7ae368c14991b808b08",
+          "name": "convenience",
+          "members": [
+            "convenience"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-1a7fa3d2c67929d9554c",
+          "name": "material feel",
+          "members": [
+            "material feel"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-65aed0666b56b3550a08",
+          "name": "user height versatility",
+          "members": [
+            "user height versatility"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-cce305c79c522fb429e9",
+          "name": "base thickness",
+          "members": [
+            "base thickness"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-bd2184b2fe80beab85b2",
+          "name": "product balance",
+          "members": [
+            "product balance"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        }
+      ]
+    },
+    "B01MU6VBOH": {
+      "groups": [
+        {
+          "id": "sg-6dd2d79f3336280de566",
+          "name": "ball control",
+          "members": [
+            "ball control"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-71e96c32df2585cf4e50",
+          "name": "air pressure",
+          "members": [
+            "air pressure"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-ef3d65f23ad1b4a4c8f8",
+          "name": "air retention",
+          "members": [
+            "air retention"
+          ],
+          "dimensions": [
+            "durability",
+            "liquid_containment"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-a27445367aa88a448060",
+          "name": "color brightness",
+          "members": [
+            "color brightness"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-fec9ff1e09f26ef35334",
+          "name": "ball visibility",
+          "members": [
+            "ball visibility"
+          ],
+          "dimensions": [
+            "access_retrieval"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance",
+            "color"
+          ]
+        },
+        {
+          "id": "sg-731de4dcbf7553dbf025",
+          "name": "delivery condition",
+          "members": [
+            "delivery condition"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-f5ffe0a4f18955d6b66c",
+          "name": "ball weight",
+          "members": [
+            "ball weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-be5a9aae02f12f0992b8",
+          "name": "material quality",
+          "members": [
+            "material quality"
+          ],
+          "dimensions": [
+            "material_quality"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-9baa57267137c7a27e6e",
+          "name": "return ease",
+          "members": [
+            "return ease"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-0e94c22002e62b60398d",
+          "name": "air inclusion",
+          "members": [
+            "air inclusion"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-312d92a53fbdb102c7a1",
+          "name": "ball bounce",
+          "members": [
+            "ball bounce"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-09349d582b86e0a14084",
+          "name": "stitching quality",
+          "members": [
+            "stitching quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-ce2e9e8005842d0ef846",
+          "name": "play enjoyment",
+          "members": [
+            "play enjoyment"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-b41842c4b93fb717b80b",
+          "name": "inflation state",
+          "members": [
+            "inflation state"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-d322fab1650f9f3fb006",
+          "name": "ball kicking comfort",
+          "members": [
+            "ball kicking comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        }
+      ]
+    },
+    "B000GC9ASU": {
+      "groups": [
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-f166c411badca6854b3a",
+          "name": "ball firmness",
+          "members": [
+            "ball firmness",
+            "ball softness"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-401aa15d7fa36ded99e8",
+          "name": "impact comfort",
+          "members": [
+            "impact comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-3d04c9510dbf06783e3b",
+          "name": "color preference",
+          "members": [
+            "color preference"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-2e289c0b3994e8b1c1fd",
+          "name": "color selection",
+          "members": [
+            "color selection"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-6dd2d79f3336280de566",
+          "name": "ball control",
+          "members": [
+            "ball control"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-c61bd90356dc3965c6c3",
+          "name": "ball consistency",
+          "members": [
+            "ball consistency"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-782c9f864258a48477a7",
+          "name": "ball handling",
+          "members": [
+            "ball handling"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-be5a9aae02f12f0992b8",
+          "name": "material quality",
+          "members": [
+            "material quality"
+          ],
+          "dimensions": [
+            "material_quality"
+          ]
+        },
+        {
+          "id": "sg-2a1ff955ee7cf9eb6c24",
+          "name": "handling ease",
+          "members": [
+            "handling ease"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-312d92a53fbdb102c7a1",
+          "name": "ball bounce",
+          "members": [
+            "ball bounce"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-f662054c8e2d8b041c29",
+          "name": "ball flight",
+          "members": [
+            "ball flight"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        }
+      ]
+    },
+    "B09MJKJYLQ": {
+      "groups": [
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-d36baa27a909bc41c91f",
+          "name": "wearing stability",
+          "members": [
+            "wearing stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-6538be407ea90996267c",
+          "name": "band stability",
+          "members": [
+            "band stability",
+            "band laying stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-71422ece993c9af3cf4f",
+          "name": "compactness",
+          "members": [
+            "compactness"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-c7d1cea346d720435651",
+          "name": "band diameter",
+          "members": [
+            "band diameter"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-606df840bf66d142d141",
+          "name": "exercise suitability",
+          "members": [
+            "exercise suitability",
+            "home exercise suitability",
+            "exercise level suitability",
+            "exercise routine suitability"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-0ce93760df063ab77221",
+          "name": "exercise effectiveness",
+          "members": [
+            "exercise effectiveness",
+            "exercise performance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-0a62bd400e2032847ead",
+          "name": "delivery timeliness",
+          "members": [
+            "delivery timeliness",
+            "delivery speed"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-4d91e8a8987e690be07e",
+          "name": "muscle tone creation",
+          "members": [
+            "muscle tone creation"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-1b3dac606a4fbc7c6793",
+          "name": "band width",
+          "members": [
+            "band width"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-0aa6ef199a8f86e3467c",
+          "name": "cut resistance",
+          "members": [
+            "cut resistance"
+          ],
+          "dimensions": [
+            "physical_protection"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality",
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-efa7092261c247ff10b7",
+          "name": "ease of rolling",
+          "members": [
+            "ease of rolling"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-e6859fcd367fb69f2034",
+          "name": "ease of unrolling",
+          "members": [
+            "ease of unrolling"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-ad582f22ebce7864db00",
+          "name": "stickiness",
+          "members": [
+            "stickiness"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-4d9dd1634542c6a36c7b",
+          "name": "portability",
+          "members": [
+            "portability"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "folding_packing",
+            "operation_usability",
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-e9a7cfc5088ef8e1f65f",
+          "name": "exercise resistance",
+          "members": [
+            "exercise resistance",
+            "stretch resistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-7d70c0f4cfc33b802245",
+          "name": "strength training effectiveness",
+          "members": [
+            "strength training effectiveness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-5bb430ed4b8672de0006",
+          "name": "band rolling resistance",
+          "members": [
+            "band rolling resistance"
+          ],
+          "dimensions": [
+            "durability",
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-551ee126020bd2c6f977",
+          "name": "exercise comfort",
+          "members": [
+            "exercise comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-5d7c9ac1072ded732ff8",
+          "name": "ease of use",
+          "members": [
+            "ease of use"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-055a148d9a387fcdafe6",
+          "name": "storage convenience",
+          "members": [
+            "storage convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-e5580616707951dc97fc",
+          "name": "exercise intensity",
+          "members": [
+            "exercise intensity"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-d878f795b95de5ad3d59",
+          "name": "versatility",
+          "members": [
+            "versatility"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-17630ab4ba771d767fd3",
+          "name": "exercise instruction relevance",
+          "members": [
+            "exercise instruction relevance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-d721a0c4a4b5afea20e0",
+          "name": "resistance options",
+          "members": [
+            "resistance options",
+            "exercise resistance options"
+          ],
+          "dimensions": [
+            "adjustability",
+            "exercise_performance",
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-1ffb06ceb9c15df1356c",
+          "name": "grip comfort",
+          "members": [
+            "grip comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-2e326a9d27c424427bf4",
+          "name": "packaging usefulness",
+          "members": [
+            "packaging usefulness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-0149bd09c423dcf2dd11",
+          "name": "band retention",
+          "members": [
+            "band retention"
+          ],
+          "dimensions": [
+            "durability",
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-be5a9aae02f12f0992b8",
+          "name": "material quality",
+          "members": [
+            "material quality",
+            "material suitability"
+          ],
+          "dimensions": [
+            "material_quality"
+          ]
+        },
+        {
+          "id": "sg-837bce5805c17097b39e",
+          "name": "exercise accessibility",
+          "members": [
+            "exercise accessibility"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-2e180d5acd4e7876ee48",
+          "name": "odor",
+          "members": [
+            "odor"
+          ],
+          "dimensions": [
+            "odor_taste"
+          ]
+        },
+        {
+          "id": "sg-ce1b7c34b9228f3c4632",
+          "name": "set completeness",
+          "members": [
+            "set completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-535e90b3fa8a642b9534",
+          "name": "exercise range",
+          "members": [
+            "exercise range"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-50b042d77790808ae0ea",
+          "name": "slip resistance",
+          "members": [
+            "slip resistance",
+            "band slippage resistance"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-aef9295fd5f1fcf50038",
+          "name": "wearing comfort",
+          "members": [
+            "wearing comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-b096fcc4a34b23e93010",
+          "name": "exercise guidance",
+          "members": [
+            "exercise guidance",
+            "exercise resources"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-4bb27dc35ce6e6cf2af7",
+          "name": "material strength",
+          "members": [
+            "material strength",
+            "strength"
+          ],
+          "dimensions": [
+            "material_quality",
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-1c77b41bc182559d7c53",
+          "name": "packaging convenience",
+          "members": [
+            "packaging convenience"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-ce9666635c580c825aa4",
+          "name": "color variety",
+          "members": [
+            "color variety"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-cb34baaa6acd0b7f2c59",
+          "name": "sturdiness",
+          "members": [
+            "sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-5da815ba2e605edb2e44",
+          "name": "advertised product correspondence",
+          "members": [
+            "advertised product correspondence"
+          ],
+          "dimensions": [
+            "listing_accuracy"
+          ]
+        },
+        {
+          "id": "sg-db59023b5ea651703243",
+          "name": "strength markings",
+          "members": [
+            "strength markings"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-e54dbe7388c7ac2a59bf",
+          "name": "ease of packing",
+          "members": [
+            "ease of packing"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-d31ca51920452a06bdee",
+          "name": "ease of band takedown",
+          "members": [
+            "ease of band takedown"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-38b1eb9ef2d17ed8c591",
+          "name": "exercise versatility",
+          "members": [
+            "exercise versatility",
+            "exercise variety"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-8a4424b2e6123fe3cfc1",
+          "name": "resistance level indication",
+          "members": [
+            "resistance level indication",
+            "resistance level labeling"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-3bad595f913a47556012",
+          "name": "instructional visuals",
+          "members": [
+            "instructional visuals"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-3a81c51913ca367502ae",
+          "name": "shape retention",
+          "members": [
+            "shape retention",
+            "elasticity retention"
+          ],
+          "dimensions": [
+            "durability",
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-19a43ea32c1574a8ed3a",
+          "name": "exercise movement assistance",
+          "members": [
+            "exercise movement assistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-15b38651fe6cae1042f3",
+          "name": "resistance labeling",
+          "members": [
+            "resistance labeling"
+          ],
+          "dimensions": [
+            "feature_availability",
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-10d558de1e60c4e0229c",
+          "name": "exercise difficulty indication",
+          "members": [
+            "exercise difficulty indication"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-78ee2740f496f47c5e8c",
+          "name": "instructional content",
+          "members": [
+            "instructional content"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-16ad5912996b19f6a111",
+          "name": "break resistance",
+          "members": [
+            "break resistance"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-2f626ecd13d8f0778529",
+          "name": "band length",
+          "members": [
+            "band length"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-7a491f778d0497c56a2f",
+          "name": "sweat resistance",
+          "members": [
+            "sweat resistance"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-9c33eba62fec4caf8ce8",
+          "name": "resistance adjustment",
+          "members": [
+            "resistance adjustment"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-547dea27a60908533b23",
+          "name": "band opening size",
+          "members": [
+            "band opening size"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-ef16681ea82f60f6184e",
+          "name": "dirt transfer",
+          "members": [
+            "dirt transfer"
+          ],
+          "dimensions": [
+            "hygiene_cleaning"
+          ]
+        },
+        {
+          "id": "sg-3d933b66efc21c35e3d3",
+          "name": "storage organization",
+          "members": [
+            "storage organization"
+          ],
+          "dimensions": [
+            "capacity_organization"
+          ]
+        },
+        {
+          "id": "sg-d47425c12543a2507eae",
+          "name": "band flatness",
+          "members": [
+            "band flatness"
+          ],
+          "dimensions": [
+            "dimensions",
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-88cba1dfba25e9078efe",
+          "name": "resistance range",
+          "members": [
+            "resistance range",
+            "resistance variety"
+          ],
+          "dimensions": [
+            "adjustability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-2ed6f1ddf741ee796e82",
+          "name": "size variety",
+          "members": [
+            "size variety"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-14d849ff022f8cd09bfb",
+          "name": "resistance strength",
+          "members": [
+            "resistance strength"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-4bba65f5717d3eb6aad9",
+          "name": "resistance measurement accuracy",
+          "members": [
+            "resistance measurement accuracy"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-baf38939d002e4cfa7e8",
+          "name": "resistance intensity",
+          "members": [
+            "resistance intensity"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-a27445367aa88a448060",
+          "name": "color brightness",
+          "members": [
+            "color brightness"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-1aacba418e9778eb8bc3",
+          "name": "instruction usefulness",
+          "members": [
+            "instruction usefulness"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-d8b4fd58c5938074683d",
+          "name": "exercise assistance",
+          "members": [
+            "exercise assistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-19525467109ac8c8846b",
+          "name": "band tightness",
+          "members": [
+            "band tightness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-7480bf7bb0e10165c058",
+          "name": "ease of odor removal",
+          "members": [
+            "ease of odor removal"
+          ],
+          "dimensions": [
+            "hygiene_cleaning"
+          ]
+        },
+        {
+          "id": "sg-349543c18201758b4142",
+          "name": "customer service",
+          "members": [
+            "customer service"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-9ba5d957f2837308c846",
+          "name": "warranty",
+          "members": [
+            "warranty"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-d53cd1b42e8b24d3caa5",
+          "name": "fabric tear resistance",
+          "members": [
+            "fabric tear resistance",
+            "fabric separation resistance"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-18090852d953fe7b928e",
+          "name": "return availability",
+          "members": [
+            "return availability"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-a4b05fdc1c0b1057e55b",
+          "name": "band thickness",
+          "members": [
+            "band thickness"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-5ff40de774f0c40308e9",
+          "name": "elasticity",
+          "members": [
+            "elasticity"
+          ],
+          "dimensions": [
+            "contact_feel",
+            "exercise_performance",
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-5da6c6f8f76d1eda115a",
+          "name": "skin chafing",
+          "members": [
+            "skin chafing"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-ee975fcfdfe3ee022b7a",
+          "name": "exercise pain relief",
+          "members": [
+            "exercise pain relief"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-c9fbb44a4c3ecb957ef8",
+          "name": "cut quality",
+          "members": [
+            "cut quality"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-d5d3056337d698abb259",
+          "name": "elastic deformation resistance",
+          "members": [
+            "elastic deformation resistance"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-a1fda00f35116e64cba8",
+          "name": "seller service",
+          "members": [
+            "seller service"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-51a18bbc18396ba4878b",
+          "name": "range of motion assistance",
+          "members": [
+            "range of motion assistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-2e2007a869234c8f757d",
+          "name": "band resistance",
+          "members": [
+            "band resistance"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-4d86024b9d5232643a5c",
+          "name": "material allergy",
+          "members": [
+            "material allergy"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-76eda81a6e4a13ae9c84",
+          "name": "beginner suitability",
+          "members": [
+            "beginner suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-73e22b4c33233b399408",
+          "name": "carrying convenience",
+          "members": [
+            "carrying convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-f7be01ee892a60b670e8",
+          "name": "odor transfer",
+          "members": [
+            "odor transfer"
+          ],
+          "dimensions": [
+            "odor_taste"
+          ]
+        },
+        {
+          "id": "sg-a702e851a47f8d1c2d55",
+          "name": "exercise resistance progression",
+          "members": [
+            "exercise resistance progression"
+          ],
+          "dimensions": [
+            "adjustability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-001b2a07c68f2aa50609",
+          "name": "resistance progression",
+          "members": [
+            "resistance progression"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-bd535efa2ee82742263b",
+          "name": "package clarity",
+          "members": [
+            "package clarity"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-b67cbedcf87d68639fe4",
+          "name": "therapy suitability",
+          "members": [
+            "therapy suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-fc06b534d439eaa8dee7",
+          "name": "band curl resistance",
+          "members": [
+            "band curl resistance"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-2b55b8f61a8e87557890",
+          "name": "material thickness",
+          "members": [
+            "material thickness"
+          ],
+          "dimensions": [
+            "material_quality"
+          ]
+        },
+        {
+          "id": "sg-420cc1c57e2604744d83",
+          "name": "packaging completeness",
+          "members": [
+            "packaging completeness",
+            "package completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-0f31e7a2ff68c699d89b",
+          "name": "instruction availability",
+          "members": [
+            "instruction availability"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-7acc2160377b6a9954d6",
+          "name": "packaging appearance",
+          "members": [
+            "packaging appearance"
+          ],
+          "dimensions": [
+            "appearance",
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-97b584bc96c0e224fa9f",
+          "name": "playfulness",
+          "members": [
+            "playfulness"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-cac3b31d69dd2744eb58",
+          "name": "pocket usefulness",
+          "members": [
+            "pocket usefulness"
+          ],
+          "dimensions": [
+            "capacity_organization"
+          ]
+        },
+        {
+          "id": "sg-0e452995c2322d79862e",
+          "name": "band size",
+          "members": [
+            "band size",
+            "band loop size"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-12798513f0e571acc479",
+          "name": "exercise resistance range",
+          "members": [
+            "exercise resistance range"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-3ee9cd57b7d4544359c8",
+          "name": "ease of positioning",
+          "members": [
+            "ease of positioning"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-d4b9046bb840431164e2",
+          "name": "storage compression",
+          "members": [
+            "storage compression"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-9ab00433e3d81316fa03",
+          "name": "folding quality",
+          "members": [
+            "folding quality"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-23c724f761eec5625354",
+          "name": "service speed",
+          "members": [
+            "service speed"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-0890ed7da5da94c5cb51",
+          "name": "packaging organization",
+          "members": [
+            "packaging organization"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-9acf14d79fc807d1d807",
+          "name": "strength progression",
+          "members": [
+            "strength progression",
+            "exercise progression"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-892a3fedb04e7fb24f4b",
+          "name": "exercise efficiency",
+          "members": [
+            "exercise efficiency",
+            "exercise convenience"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-166a3222cd154308974e",
+          "name": "color usefulness",
+          "members": [
+            "color usefulness"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-08a1c660c33bcdcbf3e9",
+          "name": "lay flat retention",
+          "members": [
+            "lay flat retention"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-8da9ead11a4db11760f3",
+          "name": "firmness",
+          "members": [
+            "firmness"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-0c256671fb15fe5386b4",
+          "name": "band tension options",
+          "members": [
+            "band tension options"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-0ae40f11cfbcd1582660",
+          "name": "door stop operation",
+          "members": [
+            "door stop operation"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-29b6d4f03a3c2271316c",
+          "name": "bag organization",
+          "members": [
+            "bag organization"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-f6a27879bb3470aef9cb",
+          "name": "strength options",
+          "members": [
+            "strength options"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-c03bdc8e405595ff5c8e",
+          "name": "grip usability",
+          "members": [
+            "grip usability"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-60f72e126b8889f59fef",
+          "name": "carrying case appearance",
+          "members": [
+            "carrying case appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-d7b96d2d9e2cae2cdea7",
+          "name": "resistance resistance",
+          "members": [
+            "resistance resistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-0c28dbe7476c1237a480",
+          "name": "carrying case usefulness",
+          "members": [
+            "carrying case usefulness"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-3c67e507365965279a11",
+          "name": "size accuracy",
+          "members": [
+            "size accuracy"
+          ],
+          "dimensions": [
+            "listing_accuracy"
+          ]
+        },
+        {
+          "id": "sg-3d04c9510dbf06783e3b",
+          "name": "color preference",
+          "members": [
+            "color preference"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-82becb3746c71edc4b46",
+          "name": "packaging waste",
+          "members": [
+            "packaging waste"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        }
+      ]
+    },
+    "B09BPDC4L2": {
+      "groups": [
+        {
+          "id": "sg-5a4ad99d595d4f169e20",
+          "name": "novice usability",
+          "members": [
+            "novice usability"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-04395fd30d299b664994",
+          "name": "grip size",
+          "members": [
+            "grip size"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        }
+      ]
+    },
+    "B074TFG74X": {
+      "groups": [
+        {
+          "id": "sg-b77ebdfa142c2917e305",
+          "name": "racket feel",
+          "members": [
+            "racket feel"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-1ffb06ceb9c15df1356c",
+          "name": "grip comfort",
+          "members": [
+            "grip comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-587089b4175994662333",
+          "name": "tennis elbow prevention",
+          "members": [
+            "tennis elbow prevention"
+          ],
+          "dimensions": []
+        }
+      ]
+    },
+    "B01IMPAKEA": {
+      "groups": [
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-3560c1a04740b8a7edba",
+          "name": "power generation",
+          "members": [
+            "power generation"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-040a0c73c0362ad8440b",
+          "name": "ball spin control",
+          "members": [
+            "ball spin control"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-6dd2d79f3336280de566",
+          "name": "ball control",
+          "members": [
+            "ball control"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-b65696d341a1421df691",
+          "name": "ball placement",
+          "members": [
+            "ball placement"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-0c28dbe7476c1237a480",
+          "name": "carrying case usefulness",
+          "members": [
+            "carrying case usefulness"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        }
+      ]
+    },
+    "B0BYBKRLCY": {
+      "groups": [
+        {
+          "id": "sg-f0ab1bfe981f8759ebdf",
+          "name": "braking performance",
+          "members": [
+            "braking performance",
+            "braking safety"
+          ],
+          "dimensions": [
+            "mechanical_performance",
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-35314d8a854fab271122",
+          "name": "seat size",
+          "members": [
+            "seat size"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-97f8b6bd6a3deae0ba21",
+          "name": "packaging quality",
+          "members": [
+            "packaging quality",
+            "packaging protection"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-114613aae5c5bc24a54c",
+          "name": "ease of assembly",
+          "members": [
+            "ease of assembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-c65466216a0d45fe772b",
+          "name": "package completeness",
+          "members": [
+            "package completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-bf5468d3503961e78b86",
+          "name": "ride stability",
+          "members": [
+            "ride stability",
+            "vehicle stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-d878f795b95de5ad3d59",
+          "name": "versatility",
+          "members": [
+            "versatility"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-3a2ab69864090c26c1e9",
+          "name": "storage space efficiency",
+          "members": [
+            "storage space efficiency"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-0a62bd400e2032847ead",
+          "name": "delivery timeliness",
+          "members": [
+            "delivery timeliness"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-cb34baaa6acd0b7f2c59",
+          "name": "sturdiness",
+          "members": [
+            "sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-0163bdf1522c2dbf0fed",
+          "name": "seat support",
+          "members": [
+            "seat support"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-37d8729eea9e39d4a746",
+          "name": "seating comfort",
+          "members": [
+            "seating comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-5ef05e1bb49ee476b8ba",
+          "name": "gear system",
+          "members": [
+            "gear system"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-a60bccdb492db6d3681b",
+          "name": "instructions clarity",
+          "members": [
+            "instructions clarity"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-5da815ba2e605edb2e44",
+          "name": "advertised product correspondence",
+          "members": [
+            "advertised product correspondence"
+          ],
+          "dimensions": [
+            "listing_accuracy"
+          ]
+        },
+        {
+          "id": "sg-b400f6efc6f9ab9bdceb",
+          "name": "handlebar width",
+          "members": [
+            "handlebar width"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-0b9abd7b7a2ff393ed3a",
+          "name": "off-road terrain performance",
+          "members": [
+            "off-road terrain performance"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-282bd4100a8164dc3e0e",
+          "name": "component completeness",
+          "members": [
+            "component completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-39eb3fe66ace00f7435f",
+          "name": "hub operation",
+          "members": [
+            "hub operation"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-b3b244ddbee860425d09",
+          "name": "urban riding suitability",
+          "members": [
+            "urban riding suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-0ce93760df063ab77221",
+          "name": "exercise effectiveness",
+          "members": [
+            "exercise effectiveness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        }
+      ]
+    },
+    "B07WV3CDPS": {
+      "groups": [
+        {
+          "id": "sg-da4270e3735a3418c9d4",
+          "name": "fit",
+          "members": [
+            "fit"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-d36baa27a909bc41c91f",
+          "name": "wearing stability",
+          "members": [
+            "wearing stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-88c71463a38f8f1b702b",
+          "name": "material softness",
+          "members": [
+            "material softness"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-aef9295fd5f1fcf50038",
+          "name": "wearing comfort",
+          "members": [
+            "wearing comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-7826a9b8b4fa34348062",
+          "name": "wash resistance",
+          "members": [
+            "wash resistance"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-cac3b31d69dd2744eb58",
+          "name": "pocket usefulness",
+          "members": [
+            "pocket usefulness"
+          ],
+          "dimensions": [
+            "capacity_organization"
+          ]
+        }
+      ]
+    },
+    "B089YH7QHL": {
+      "groups": [
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-349543c18201758b4142",
+          "name": "customer service",
+          "members": [
+            "customer service"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-62ceedcd51258e33e0ce",
+          "name": "remote control usability",
+          "members": [
+            "remote control usability"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-f1713b0ef7c99d97f97d",
+          "name": "walking suitability",
+          "members": [
+            "walking suitability"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-28ff0444d7c24904501e",
+          "name": "speed accuracy",
+          "members": [
+            "speed accuracy"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-30fa5708eeac9f2f483b",
+          "name": "distance accuracy",
+          "members": [
+            "distance accuracy"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-4d9dd1634542c6a36c7b",
+          "name": "portability",
+          "members": [
+            "portability"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-8d2be4bc4b68ee2b4799",
+          "name": "space clearance",
+          "members": [
+            "space clearance"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-60237620704864f11f7f",
+          "name": "operating noise",
+          "members": [
+            "operating noise"
+          ],
+          "dimensions": [
+            "acoustic"
+          ]
+        },
+        {
+          "id": "sg-1c01f802eeb395b3f129",
+          "name": "sweat induction",
+          "members": [
+            "sweat induction"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-2f3afc265d6bf6b30474",
+          "name": "belt operation",
+          "members": [
+            "belt operation"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-c5b1d7e5125c175973f5",
+          "name": "belt alignment",
+          "members": [
+            "belt alignment"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-96ec62bcf2658e342579",
+          "name": "refund offer",
+          "members": [
+            "refund offer"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-0117573e384c0c741049",
+          "name": "space efficiency",
+          "members": [
+            "space efficiency",
+            "storage space"
+          ],
+          "dimensions": [
+            "dimensions",
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-385eb02b1ff7ae7b27ac",
+          "name": "ease of installation",
+          "members": [
+            "ease of installation"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-2f0ad9287013e7180291",
+          "name": "ease of maintenance",
+          "members": [
+            "ease of maintenance"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-114613aae5c5bc24a54c",
+          "name": "ease of assembly",
+          "members": [
+            "ease of assembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-5d7c9ac1072ded732ff8",
+          "name": "ease of use",
+          "members": [
+            "ease of use"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-1b229b36b1db1b394e9b",
+          "name": "home suitability",
+          "members": [
+            "home suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-11c3b4c662b15162df20",
+          "name": "exercise usability",
+          "members": [
+            "exercise usability"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-a55bf21d01770aebb92b",
+          "name": "music integration",
+          "members": [
+            "music integration"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-b93b000c404339099dd9",
+          "name": "latch operation",
+          "members": [
+            "latch operation"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-69d8d30042b6727a5c26",
+          "name": "space suitability",
+          "members": [
+            "space suitability"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-4e5f41da689a160cc8eb",
+          "name": "folding convenience",
+          "members": [
+            "folding convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-0f4b9fd0913f2081245a",
+          "name": "packaging protection",
+          "members": [
+            "packaging protection"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-04f171b5b86ec5320b5f",
+          "name": "motor durability",
+          "members": [
+            "motor durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-e546b67fc533654d87d8",
+          "name": "replacement cost",
+          "members": [
+            "replacement cost"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-ddaf67a7174a0b25a650",
+          "name": "delivery service",
+          "members": [
+            "delivery service"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-f0d53dc0e89c03938879",
+          "name": "color accuracy",
+          "members": [
+            "color accuracy"
+          ],
+          "dimensions": [
+            "color"
+          ]
+        },
+        {
+          "id": "sg-e73503955f00bdf5b6df",
+          "name": "controller battery inclusion",
+          "members": [
+            "controller battery inclusion"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-a60bccdb492db6d3681b",
+          "name": "instructions clarity",
+          "members": [
+            "instructions clarity"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-055a148d9a387fcdafe6",
+          "name": "storage convenience",
+          "members": [
+            "storage convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-71422ece993c9af3cf4f",
+          "name": "compactness",
+          "members": [
+            "compactness"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-8781dc147e847a17e646",
+          "name": "learning curve",
+          "members": [
+            "learning curve"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-f5d3e466fa0f50dfd33d",
+          "name": "brake operation",
+          "members": [
+            "brake operation"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-38b1eb9ef2d17ed8c591",
+          "name": "exercise versatility",
+          "members": [
+            "exercise versatility"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-e5580616707951dc97fc",
+          "name": "exercise intensity",
+          "members": [
+            "exercise intensity"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        }
+      ]
+    },
+    "B0C2Z2JZGB": {
+      "groups": [
+        {
+          "id": "sg-60237620704864f11f7f",
+          "name": "operating noise",
+          "members": [
+            "operating noise"
+          ],
+          "dimensions": [
+            "acoustic"
+          ]
+        },
+        {
+          "id": "sg-f12e48ed3608858d30bc",
+          "name": "pedaling smoothness",
+          "members": [
+            "pedaling smoothness",
+            "ride smoothness"
+          ],
+          "dimensions": [
+            "mechanical_performance",
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-47d9d8b61aef28b7e72d",
+          "name": "position adjustability",
+          "members": [
+            "position adjustability",
+            "height adjustability"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-9a858ea07bcbb8b34029",
+          "name": "display readability",
+          "members": [
+            "display readability"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-cb34baaa6acd0b7f2c59",
+          "name": "sturdiness",
+          "members": [
+            "sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-114613aae5c5bc24a54c",
+          "name": "ease of assembly",
+          "members": [
+            "ease of assembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-c65466216a0d45fe772b",
+          "name": "package completeness",
+          "members": [
+            "package completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-984647aedbe023a8ae6c",
+          "name": "assembly time",
+          "members": [
+            "assembly time"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-4d9dd1634542c6a36c7b",
+          "name": "portability",
+          "members": [
+            "portability"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-b5fa22507792a5f83b64",
+          "name": "adjustability",
+          "members": [
+            "adjustability"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-e5580616707951dc97fc",
+          "name": "exercise intensity",
+          "members": [
+            "exercise intensity"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-0117573e384c0c741049",
+          "name": "space efficiency",
+          "members": [
+            "space efficiency",
+            "storage space efficiency"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-e9a7cfc5088ef8e1f65f",
+          "name": "exercise resistance",
+          "members": [
+            "exercise resistance"
+          ],
+          "dimensions": [
+            "exercise_performance",
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-fad7d5048557e911eaf0",
+          "name": "included accessories",
+          "members": [
+            "included accessories"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-925bcda3567fbf914fec",
+          "name": "display brightness",
+          "members": [
+            "display brightness"
+          ],
+          "dimensions": [
+            "lighting_visibility"
+          ]
+        },
+        {
+          "id": "sg-99019e15cfb002d68801",
+          "name": "tension adjustability",
+          "members": [
+            "tension adjustability"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-be5a9aae02f12f0992b8",
+          "name": "material quality",
+          "members": [
+            "material quality"
+          ],
+          "dimensions": [
+            "material_quality"
+          ]
+        },
+        {
+          "id": "sg-a7f4d5e65e4d992bdf4f",
+          "name": "tablet storage",
+          "members": [
+            "tablet storage"
+          ],
+          "dimensions": [
+            "access_retrieval"
+          ]
+        },
+        {
+          "id": "sg-e01673e1fa31fe5cc627",
+          "name": "tablet display visibility",
+          "members": [
+            "tablet display visibility"
+          ],
+          "dimensions": [
+            "access_retrieval"
+          ]
+        },
+        {
+          "id": "sg-9f29a0b93c487e3c672d",
+          "name": "seat comfort",
+          "members": [
+            "seat comfort",
+            "seating comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-396375171f304fe15406",
+          "name": "tablet storage space",
+          "members": [
+            "tablet storage space"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-e0fb4108a7691e2aaac1",
+          "name": "water bottle mount",
+          "members": [
+            "water bottle mount",
+            "bottle holder"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-49ec73968bcd3ad8bf58",
+          "name": "iPad holder",
+          "members": [
+            "ipad holder",
+            "tablet or phone holder"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-8ccfc5e2a6024c4fb166",
+          "name": "resistance control",
+          "members": [
+            "resistance control"
+          ],
+          "dimensions": [
+            "adjustability",
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-149299896563b46410b2",
+          "name": "maneuverability",
+          "members": [
+            "maneuverability"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-a087e8a46038927a2d9c",
+          "name": "handlegrip retention",
+          "members": [
+            "handlegrip retention"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-bd6f57d89c4df51be1f1",
+          "name": "phone storage",
+          "members": [
+            "phone storage"
+          ],
+          "dimensions": [
+            "capacity_organization"
+          ]
+        },
+        {
+          "id": "sg-12e3b0dc52f84b5edc63",
+          "name": "braking effectiveness",
+          "members": [
+            "braking effectiveness"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-99fa2505b737dffd2c86",
+          "name": "monitor availability",
+          "members": [
+            "monitor availability"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-76eda81a6e4a13ae9c84",
+          "name": "beginner suitability",
+          "members": [
+            "beginner suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-1d00ec5ab528e3169b17",
+          "name": "tool completeness",
+          "members": [
+            "tool completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-5336e45ec56b272f36db",
+          "name": "seat completeness",
+          "members": [
+            "seat completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-731de4dcbf7553dbf025",
+          "name": "delivery condition",
+          "members": [
+            "delivery condition"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-cc3c28d70fc36ee55a70",
+          "name": "manual hygiene",
+          "members": [
+            "manual hygiene"
+          ],
+          "dimensions": [
+            "hygiene_cleaning"
+          ]
+        },
+        {
+          "id": "sg-37e5b894ddcecc742efc",
+          "name": "attachment compatibility",
+          "members": [
+            "attachment compatibility"
+          ],
+          "dimensions": [
+            "equipment_compatibility"
+          ]
+        },
+        {
+          "id": "sg-cdf86630debc9d9868b4",
+          "name": "product stability",
+          "members": [
+            "product stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-7b1188bbeb9e120d9ee5",
+          "name": "display usability",
+          "members": [
+            "display usability"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-6fba7a2920e44b81f108",
+          "name": "pedal cage retention",
+          "members": [
+            "pedal cage retention"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-a7a2664708397e6b4553",
+          "name": "pedal surface feel",
+          "members": [
+            "pedal surface feel"
+          ],
+          "dimensions": [
+            "contact_feel"
+          ]
+        },
+        {
+          "id": "sg-2c5ccc35f01ba3eb591b",
+          "name": "protective effectiveness",
+          "members": [
+            "protective effectiveness"
+          ],
+          "dimensions": [
+            "physical_protection"
+          ]
+        },
+        {
+          "id": "sg-adda9dcbc2b049b7f705",
+          "name": "pad durability",
+          "members": [
+            "pad durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-0547e23f0e0f65090505",
+          "name": "iPad holder sturdiness",
+          "members": [
+            "ipad holder sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-de8687094350c310fb8e",
+          "name": "vibration noise",
+          "members": [
+            "vibration noise"
+          ],
+          "dimensions": [
+            "acoustic"
+          ]
+        },
+        {
+          "id": "sg-385eb02b1ff7ae7b27ac",
+          "name": "ease of installation",
+          "members": [
+            "ease of installation"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-6378552a0ebf7032c028",
+          "name": "home exercise convenience",
+          "members": [
+            "home exercise convenience"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-569f5dd6ff8c545a7713",
+          "name": "brake bracket durability",
+          "members": [
+            "brake bracket durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        }
+      ]
+    },
+    "B009QXP77I": {
+      "groups": [
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        },
+        {
+          "id": "sg-114613aae5c5bc24a54c",
+          "name": "ease of assembly",
+          "members": [
+            "ease of assembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-60237620704864f11f7f",
+          "name": "operating noise",
+          "members": [
+            "operating noise"
+          ],
+          "dimensions": [
+            "acoustic"
+          ]
+        },
+        {
+          "id": "sg-369ace0552314fbfad3f",
+          "name": "exercise timer",
+          "members": [
+            "exercise timer"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-55f49ee760807a0d84e3",
+          "name": "repetition counter",
+          "members": [
+            "repetition counter"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-04ada535ed8919d32d6e",
+          "name": "activity enjoyment",
+          "members": [
+            "activity enjoyment",
+            "exercise enjoyment"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-5d7c9ac1072ded732ff8",
+          "name": "ease of use",
+          "members": [
+            "ease of use"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-9a4ed1d3bb77c2b36d12",
+          "name": "resistance adjustability",
+          "members": [
+            "resistance adjustability",
+            "resistance adjustment",
+            "exercise resistance adjustment"
+          ],
+          "dimensions": [
+            "adjustability",
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-de266c5240add553ef07",
+          "name": "height adjustability",
+          "members": [
+            "height adjustability"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-e9a7cfc5088ef8e1f65f",
+          "name": "exercise resistance",
+          "members": [
+            "exercise resistance",
+            "resistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-85d253e420ad3a27bb4a",
+          "name": "equipment size",
+          "members": [
+            "equipment size"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-055a148d9a387fcdafe6",
+          "name": "storage convenience",
+          "members": [
+            "storage convenience",
+            "storage space efficiency"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-cb34baaa6acd0b7f2c59",
+          "name": "sturdiness",
+          "members": [
+            "sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-c8ec0ba98ca54a8520dc",
+          "name": "range of motion",
+          "members": [
+            "range of motion"
+          ],
+          "dimensions": [
+            "dimensions",
+            "exercise_performance",
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-94642e37aa9642dc2456",
+          "name": "motion smoothness",
+          "members": [
+            "motion smoothness"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-4d9dd1634542c6a36c7b",
+          "name": "portability",
+          "members": [
+            "portability"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-da78a8432128e5c1ea63",
+          "name": "ease of disassembly",
+          "members": [
+            "ease of disassembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-afffeed2539f18983e19",
+          "name": "exercise biomechanics",
+          "members": [
+            "exercise biomechanics"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-0b562f7513d40a87ccdc",
+          "name": "seat adjustability",
+          "members": [
+            "seat adjustability"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-6ce7b35ca0ea7fc3ad84",
+          "name": "abs exercise effectiveness",
+          "members": [
+            "abs exercise effectiveness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-0ce93760df063ab77221",
+          "name": "exercise effectiveness",
+          "members": [
+            "exercise effectiveness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-342ad2230d8bbaa471c9",
+          "name": "user fit",
+          "members": [
+            "user fit"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-a1fda00f35116e64cba8",
+          "name": "seller service",
+          "members": [
+            "seller service"
+          ],
+          "dimensions": [
+            "service_returns"
+          ]
+        },
+        {
+          "id": "sg-606df840bf66d142d141",
+          "name": "exercise suitability",
+          "members": [
+            "exercise suitability"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-6bd6951b2b2abf6bc3be",
+          "name": "row pulling resistance",
+          "members": [
+            "row pulling resistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-e5580616707951dc97fc",
+          "name": "exercise intensity",
+          "members": [
+            "exercise intensity"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-76eda81a6e4a13ae9c84",
+          "name": "beginner suitability",
+          "members": [
+            "beginner suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-88cba1dfba25e9078efe",
+          "name": "resistance range",
+          "members": [
+            "resistance range"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-37d8729eea9e39d4a746",
+          "name": "seating comfort",
+          "members": [
+            "seating comfort",
+            "seat comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-3d8767e68c39eb535532",
+          "name": "family suitability",
+          "members": [
+            "family suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-5bd0fa8278fa76ff81cc",
+          "name": "seat width",
+          "members": [
+            "seat width"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-78d9cfddc68b2cb42e42",
+          "name": "seat cushioning",
+          "members": [
+            "seat cushioning",
+            "seat cushion"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        },
+        {
+          "id": "sg-a71788aadd33a3ef76e3",
+          "name": "exercise resistance levels",
+          "members": [
+            "exercise resistance levels"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-61aaf24612f93d437f5b",
+          "name": "seat height",
+          "members": [
+            "seat height"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-2b5ecc70ef4e35d46a9a",
+          "name": "heart rate response",
+          "members": [
+            "heart rate response"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-1c01f802eeb395b3f129",
+          "name": "sweat induction",
+          "members": [
+            "sweat induction"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-66b528f0bac485ba1d99",
+          "name": "full body exercise",
+          "members": [
+            "full body exercise"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-0117573e384c0c741049",
+          "name": "space efficiency",
+          "members": [
+            "space efficiency"
+          ],
+          "dimensions": [
+            "dimensions",
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-11de5699ce980feb2de9",
+          "name": "maintenance instructions",
+          "members": [
+            "maintenance instructions"
+          ],
+          "dimensions": [
+            "hygiene_cleaning"
+          ]
+        },
+        {
+          "id": "sg-c1c1346790745c942061",
+          "name": "break suitability",
+          "members": [
+            "break suitability"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-cc475e9399becf3e1038",
+          "name": "leg motion range",
+          "members": [
+            "leg motion range"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-cdf86630debc9d9868b4",
+          "name": "product stability",
+          "members": [
+            "product stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-4658a79863222016fadf",
+          "name": "exercise machine heating",
+          "members": [
+            "exercise machine heating"
+          ],
+          "dimensions": [
+            "heating"
+          ]
+        },
+        {
+          "id": "sg-0062d9763d50a66aa2d1",
+          "name": "ease of setup",
+          "members": [
+            "ease of setup"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-e316ddab47c1f1c929f6",
+          "name": "size suitability",
+          "members": [
+            "size suitability"
+          ],
+          "dimensions": [
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-402dfb8882f9706b6838",
+          "name": "exercise monotony",
+          "members": [
+            "exercise monotony"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-551ee126020bd2c6f977",
+          "name": "exercise comfort",
+          "members": [
+            "exercise comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-71422ece993c9af3cf4f",
+          "name": "compactness",
+          "members": [
+            "compactness"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-5c9733ebaaf8b75ec17b",
+          "name": "machine operation",
+          "members": [
+            "machine operation"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-0c18054e1198faf06e32",
+          "name": "user height suitability",
+          "members": [
+            "user height suitability"
+          ],
+          "dimensions": [
+            "body_fit",
+            "dimensions"
+          ]
+        },
+        {
+          "id": "sg-827525cdfa3226c06653",
+          "name": "digital display operation",
+          "members": [
+            "digital display operation"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-a1d5388326209dbbfe72",
+          "name": "exercise tracking",
+          "members": [
+            "exercise tracking",
+            "exercise motion tracking"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-c65466216a0d45fe772b",
+          "name": "package completeness",
+          "members": [
+            "package completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-cf80279ada5ff52536c2",
+          "name": "battery inclusion",
+          "members": [
+            "battery inclusion"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-837bce5805c17097b39e",
+          "name": "exercise accessibility",
+          "members": [
+            "exercise accessibility"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-40aed2461a2babf85f30",
+          "name": "impact absorption",
+          "members": [
+            "impact absorption"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        },
+        {
+          "id": "sg-cb285dd13671a1f7947a",
+          "name": "exercise motion",
+          "members": [
+            "exercise motion"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-b45ca0a7874151dba371",
+          "name": "heart rate monitoring",
+          "members": [
+            "heart rate monitoring"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-d185763230316368dc80",
+          "name": "calorie measurement",
+          "members": [
+            "calorie measurement"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-e70b22b5dbee4aa19032",
+          "name": "sweat promotion",
+          "members": [
+            "sweat promotion"
+          ],
+          "dimensions": [
+            "ventilation"
+          ]
+        },
+        {
+          "id": "sg-c7812730095a6e486e0f",
+          "name": "upper body workout",
+          "members": [
+            "upper body workout"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-ba44f84cf34b6123a610",
+          "name": "piston operating temperature",
+          "members": [
+            "piston operating temperature"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-dd99f753aee85e72847c",
+          "name": "user entry",
+          "members": [
+            "user entry"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-0a62bd400e2032847ead",
+          "name": "delivery timeliness",
+          "members": [
+            "delivery timeliness",
+            "delivery speed"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-75c23d49f0703f1aa657",
+          "name": "exercise post-exercise comfort",
+          "members": [
+            "exercise post-exercise comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-e6fece6f7f1b1b2b2a71",
+          "name": "display functionality",
+          "members": [
+            "display functionality",
+            "display usefulness"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-c69ec74342734e645829",
+          "name": "exercise posture",
+          "members": [
+            "exercise posture"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-821f9bb05f2fe30d8070",
+          "name": "leak resistance",
+          "members": [
+            "leak resistance"
+          ],
+          "dimensions": [
+            "liquid_containment"
+          ]
+        },
+        {
+          "id": "sg-0f4b9fd0913f2081245a",
+          "name": "packaging protection",
+          "members": [
+            "packaging protection"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-97ed3918af7006ccdcf6",
+          "name": "exercise impact",
+          "members": [
+            "exercise impact"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-731de4dcbf7553dbf025",
+          "name": "delivery condition",
+          "members": [
+            "delivery condition"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        }
+      ]
+    },
+    "B00224BE8O": {
+      "groups": [
+        {
+          "id": "sg-551ee126020bd2c6f977",
+          "name": "exercise comfort",
+          "members": [
+            "exercise comfort",
+            "support comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-4d9dd1634542c6a36c7b",
+          "name": "portability",
+          "members": [
+            "portability"
+          ],
+          "dimensions": [
+            "transport"
+          ]
+        },
+        {
+          "id": "sg-114613aae5c5bc24a54c",
+          "name": "ease of assembly",
+          "members": [
+            "ease of assembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-e36000a4c970ef517a60",
+          "name": "foot comfort",
+          "members": [
+            "foot comfort",
+            "walking comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-60237620704864f11f7f",
+          "name": "operating noise",
+          "members": [
+            "operating noise"
+          ],
+          "dimensions": [
+            "acoustic"
+          ]
+        },
+        {
+          "id": "sg-35531e0ce5ad1d94439b",
+          "name": "habit-forming potential",
+          "members": [
+            "habit-forming potential"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-683b531f41ec88a2f345",
+          "name": "price",
+          "members": [
+            "price"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-cb285dd13671a1f7947a",
+          "name": "exercise motion",
+          "members": [
+            "exercise motion"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-c78f2bb7490b48ba7ac7",
+          "name": "floor space efficiency",
+          "members": [
+            "floor space efficiency",
+            "space efficiency"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-5d7c9ac1072ded732ff8",
+          "name": "ease of use",
+          "members": [
+            "ease of use"
+          ],
+          "dimensions": [
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-8fc8d0dff2191bfcbe49",
+          "name": "support while doing push-ups",
+          "members": [
+            "support while doing push-ups"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        },
+        {
+          "id": "sg-cdf86630debc9d9868b4",
+          "name": "product stability",
+          "members": [
+            "product stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-5fc6115d676c35f7c3bb",
+          "name": "arm strap stability",
+          "members": [
+            "arm strap stability"
+          ],
+          "dimensions": [
+            "mechanical_performance"
+          ]
+        },
+        {
+          "id": "sg-2942dcb299885e39d548",
+          "name": "screw durability",
+          "members": [
+            "screw durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-e43cc9bdaf1850dbc40e",
+          "name": "stride motion",
+          "members": [
+            "stride motion"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-d671eff04e6a316d7b17",
+          "name": "timer accuracy",
+          "members": [
+            "timer accuracy"
+          ],
+          "dimensions": [
+            "measurement_tracking"
+          ]
+        },
+        {
+          "id": "sg-cbcca78d42a51701be13",
+          "name": "foot bed edge",
+          "members": [
+            "foot bed edge"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-25d1a03c7795b7a46362",
+          "name": "glide smoothness",
+          "members": [
+            "glide smoothness"
+          ],
+          "dimensions": [
+            "sport_performance"
+          ]
+        },
+        {
+          "id": "sg-5da815ba2e605edb2e44",
+          "name": "advertised product correspondence",
+          "members": [
+            "advertised product correspondence"
+          ],
+          "dimensions": [
+            "listing_accuracy"
+          ]
+        },
+        {
+          "id": "sg-0ce93760df063ab77221",
+          "name": "exercise effectiveness",
+          "members": [
+            "exercise effectiveness"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-2731dedfe254c1d83b35",
+          "name": "durability",
+          "members": [
+            "durability"
+          ],
+          "dimensions": [
+            "durability"
+          ]
+        },
+        {
+          "id": "sg-78d9cfddc68b2cb42e42",
+          "name": "seat cushioning",
+          "members": [
+            "seat cushioning"
+          ],
+          "dimensions": [
+            "support_cushioning"
+          ]
+        },
+        {
+          "id": "sg-fbb32d325d43d9e4bca7",
+          "name": "user position adjustability",
+          "members": [
+            "user position adjustability"
+          ],
+          "dimensions": [
+            "adjustability"
+          ]
+        },
+        {
+          "id": "sg-055a148d9a387fcdafe6",
+          "name": "storage convenience",
+          "members": [
+            "storage convenience",
+            "storage space efficiency"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-1e9861de2080057ae5b7",
+          "name": "value for money",
+          "members": [
+            "value for money"
+          ],
+          "dimensions": [
+            "value"
+          ]
+        },
+        {
+          "id": "sg-8869ac23717418fd2895",
+          "name": "joint impact",
+          "members": [
+            "joint impact"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-555298d4ed56a2263035",
+          "name": "exercise enjoyment",
+          "members": [
+            "exercise enjoyment"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-dc26877fca9f1186231b",
+          "name": "step tracking",
+          "members": [
+            "step tracking"
+          ],
+          "dimensions": [
+            "feature_availability"
+          ]
+        },
+        {
+          "id": "sg-8d6b27e9faa247e0f28e",
+          "name": "family use",
+          "members": [
+            "family use"
+          ],
+          "dimensions": [
+            "activity_suitability"
+          ]
+        },
+        {
+          "id": "sg-82899c8a73fd40af62da",
+          "name": "toe guard",
+          "members": [
+            "toe guard"
+          ],
+          "dimensions": [
+            "physical_protection"
+          ]
+        },
+        {
+          "id": "sg-0062d9763d50a66aa2d1",
+          "name": "ease of setup",
+          "members": [
+            "ease of setup",
+            "ease of installation"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-aa65f0ecae842c43ded9",
+          "name": "exercise while watching TV",
+          "members": [
+            "exercise while watching tv"
+          ],
+          "dimensions": [
+            "activity_suitability",
+            "operation_usability"
+          ]
+        },
+        {
+          "id": "sg-e5580616707951dc97fc",
+          "name": "exercise intensity",
+          "members": [
+            "exercise intensity"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-36080a60438a7366e7d4",
+          "name": "space compatibility",
+          "members": [
+            "space compatibility"
+          ],
+          "dimensions": [
+            "equipment_compatibility"
+          ]
+        },
+        {
+          "id": "sg-bc077933393681bfcbd8",
+          "name": "carrying stability",
+          "members": [
+            "carrying stability"
+          ],
+          "dimensions": [
+            "traction_stability"
+          ]
+        },
+        {
+          "id": "sg-4e5f41da689a160cc8eb",
+          "name": "folding convenience",
+          "members": [
+            "folding convenience"
+          ],
+          "dimensions": [
+            "folding_packing"
+          ]
+        },
+        {
+          "id": "sg-07999e6824f10b6da017",
+          "name": "exercise safety",
+          "members": [
+            "exercise safety"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-91ad259f362efd48bc3d",
+          "name": "return cost",
+          "members": [
+            "return cost"
+          ],
+          "dimensions": [
+            "price"
+          ]
+        },
+        {
+          "id": "sg-cb34baaa6acd0b7f2c59",
+          "name": "sturdiness",
+          "members": [
+            "sturdiness"
+          ],
+          "dimensions": [
+            "structural_strength"
+          ]
+        },
+        {
+          "id": "sg-4e3e98044d43c879d5bd",
+          "name": "arm motion range",
+          "members": [
+            "arm motion range"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-6d1622d0f2bc1a5dba81",
+          "name": "appearance",
+          "members": [
+            "appearance"
+          ],
+          "dimensions": [
+            "appearance"
+          ]
+        },
+        {
+          "id": "sg-f031b8a320b9e070ebc8",
+          "name": "glide seat comfort",
+          "members": [
+            "glide seat comfort"
+          ],
+          "dimensions": [
+            "comfort"
+          ]
+        },
+        {
+          "id": "sg-c65466216a0d45fe772b",
+          "name": "package completeness",
+          "members": [
+            "package completeness"
+          ],
+          "dimensions": [
+            "package_contents"
+          ]
+        },
+        {
+          "id": "sg-da78a8432128e5c1ea63",
+          "name": "ease of disassembly",
+          "members": [
+            "ease of disassembly"
+          ],
+          "dimensions": [
+            "assembly_installation"
+          ]
+        },
+        {
+          "id": "sg-e9a7cfc5088ef8e1f65f",
+          "name": "exercise resistance",
+          "members": [
+            "exercise resistance",
+            "resistance"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-6126798e288b63c9d9cf",
+          "name": "perceived build quality",
+          "members": [
+            "perceived build quality"
+          ],
+          "dimensions": [
+            "construction_quality"
+          ]
+        },
+        {
+          "id": "sg-da4270e3735a3418c9d4",
+          "name": "fit",
+          "members": [
+            "fit"
+          ],
+          "dimensions": [
+            "body_fit"
+          ]
+        },
+        {
+          "id": "sg-f690f76db319b52aa6c8",
+          "name": "arm engagement",
+          "members": [
+            "arm engagement"
+          ],
+          "dimensions": [
+            "exercise_performance"
+          ]
+        },
+        {
+          "id": "sg-0a62bd400e2032847ead",
+          "name": "delivery timeliness",
+          "members": [
+            "delivery timeliness"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-731de4dcbf7553dbf025",
+          "name": "delivery condition",
+          "members": [
+            "delivery condition"
+          ],
+          "dimensions": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "sg-335c27b0801f6bbea17e",
+          "name": "product weight",
+          "members": [
+            "product weight"
+          ],
+          "dimensions": [
+            "mass"
+          ]
+        }
+      ]
+    }
+  }
+}

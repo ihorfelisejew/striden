@@ -1,0 +1,35 @@
+{
+  "role": "Authored development pairs for threshold selection; not independent customer annotations",
+  "positive": [
+    ["air retention", "ability to hold air"],
+    ["battery life", "battery runtime"],
+    ["grip comfort", "handle comfort"],
+    ["assembly difficulty", "ease of assembly"],
+    ["material durability", "material longevity"],
+    ["weight accuracy", "accuracy of weight measurement"],
+    ["screen readability", "display legibility"],
+    ["package completeness", "completeness of package contents"],
+    ["odor", "chemical smell"],
+    ["size accuracy", "sizing accuracy"],
+    ["price", "purchase cost"],
+    ["water resistance", "resistance to water"]
+  ],
+  "negative": [
+    ["grip comfort", "grip durability"],
+    ["air retention", "ball bounce"],
+    ["battery life", "battery charging speed"],
+    ["screen readability", "screen durability"],
+    ["spring noise", "spring durability"],
+    ["material quality", "material smell"],
+    ["size accuracy", "weight accuracy"],
+    ["water resistance", "water capacity"],
+    ["assembly difficulty", "storage convenience"],
+    ["handle comfort", "handle size"],
+    ["price", "product weight"],
+    ["package completeness", "package damage"],
+    ["stitching durability", "fabric breathability"],
+    ["resistance level", "resistance adjustment"],
+    ["ball size", "ball durability"],
+    ["display accuracy", "display readability"]
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "role": "pretrained_base_without_adapter",
+  "preflight": "50d1512866d9f1e15b1fd634fcbb9c7119fd55338fa167901e241cf009eb0c0f",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+}

@@ -1,0 +1,8 @@
+<a class="customer-rating" href="#reviews" aria-label="Average customer star rating">
+  {% if product.rating != None %}
+    <strong>{{ product.rating_display }} <small>/ 5</small></strong>
+    <span>Overall product rating<small>Average of {{ product.rating_count }} customer star rating{{ product.rating_count|pluralize }}</small></span>
+  {% else %}
+    <span>Overall product rating<small>No customer star ratings available</small></span>
+  {% endif %}
+</a>

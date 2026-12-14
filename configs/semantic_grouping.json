@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "encoder": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "threshold": 0.645,
+  "margin": 0.02,
+  "algorithm": "product-scoped incremental complete-link cosine; exact alias first; dimension, component and facet constraints",
+  "selection": "Maximum pairwise F1 on 28 authored calibration pairs, 0.500..0.990 step 0.005; higher threshold breaks ties. Two cached encoders compared. Held-out and previous control cases excluded from selection.",
+  "calibration": "tests/fixtures/semantic_calibration.json"
+}

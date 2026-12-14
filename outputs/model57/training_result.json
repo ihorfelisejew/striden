@@ -1,0 +1,38 @@
+{
+  "completed": true,
+  "best_stable_dev_joint_f1": 0.6540880503144654,
+  "history": [
+    {
+      "step": 123,
+      "epoch": 1.0,
+      "stable_joint_f1": 0.6,
+      "fine_joint_f1": 0.4166666666666667
+    },
+    {
+      "step": 246,
+      "epoch": 2.0,
+      "stable_joint_f1": 0.5901639344262295,
+      "fine_joint_f1": 0.4495114006514658
+    },
+    {
+      "step": 369,
+      "epoch": 3.0,
+      "stable_joint_f1": 0.6540880503144654,
+      "fine_joint_f1": 0.4875
+    }
+  ],
+  "adapter": "D:\\Khnu\\Master_ABSA\\outputs\\stable_aspects_v2\\training_memory_v2\\best_adapter",
+  "adapter_files": {
+    "adapter_config.json": "d4d98d02c634e958778cbdcd69066ae2d87e900e59b7044f1f3f7fa2d3be8cb4",
+    "adapter_model.safetensors": "ff63ad2663b71fec262d85e1985e37991a887aae415a193f2e12d124f9f603c3",
+    "chat_template.jinja": "0ab115e84509e86db2bb05a63edf63778ae7fe624972cdfa982b1e59053d6710",
+    "README.md": "833350230a1599060ba1d87743ea747d06f1db5f36ee7827c6bd26182e65672a",
+    "task_config.json": "ddce9864df60129a9bab950765226e468ecb93a9ef1e6eaa55cad463cf6cc040",
+    "tokenizer.json": "79cb3c783570f1b8fe73b9ed530ae50cae9ce4b6344c0b5edefc50478847eaa4",
+    "tokenizer_config.json": "9ce680237552050e454727a9f7f78108e3958467f788b3868e65eba10a61b4ed"
+  },
+  "manifest_sha256": "7286836b9ceb3036fd0b3e55c88ed3e065f03a5d0db290849f9531cbb4744bc7",
+  "test_read": false,
+  "activated": false,
+  "meaning": "DEV-selected stable-dimension model; fine F1 remains a separate unchanged task"
+}

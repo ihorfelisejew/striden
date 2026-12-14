@@ -1,0 +1,3 @@
+-r requirements.txt
+datasets==5.0.1
+nbformat>=5.10

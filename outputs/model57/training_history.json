@@ -1,0 +1,20 @@
+[
+  {
+    "step": 123,
+    "epoch": 1.0,
+    "stable_joint_f1": 0.6,
+    "fine_joint_f1": 0.4166666666666667
+  },
+  {
+    "step": 246,
+    "epoch": 2.0,
+    "stable_joint_f1": 0.5901639344262295,
+    "fine_joint_f1": 0.4495114006514658
+  },
+  {
+    "step": 369,
+    "epoch": 3.0,
+    "stable_joint_f1": 0.6540880503144654,
+    "fine_joint_f1": 0.4875
+  }
+]

@@ -1,0 +1,1644 @@
+{
+  "stable_dimensions": {
+    "reference_type": "Source-first AI reference, not independent human gold",
+    "reviews": 60,
+    "products": 12,
+    "statuses": {
+      "done": 18,
+      "failed": 42
+    },
+    "metrics": {
+      "aspect": {
+        "tp": 5,
+        "fp": 6,
+        "fn": 156,
+        "precision": 0.45454545454545453,
+        "recall": 0.031055900621118012,
+        "f1": 0.05813953488372093
+      },
+      "aspect_sentiment": {
+        "tp": 4,
+        "fp": 7,
+        "fn": 160,
+        "precision": 0.36363636363636365,
+        "recall": 0.024390243902439025,
+        "f1": 0.045714285714285714
+      },
+      "joint_evidence": {
+        "tp": 3,
+        "fp": 9,
+        "fn": 165,
+        "precision": 0.25,
+        "recall": 0.017857142857142856,
+        "f1": 0.03333333333333333
+      }
+    },
+    "exact_names_no_aliases": {
+      "aspect": {
+        "tp": 5,
+        "fp": 6,
+        "fn": 156,
+        "precision": 0.45454545454545453,
+        "recall": 0.031055900621118012,
+        "f1": 0.05813953488372093
+      },
+      "aspect_sentiment": {
+        "tp": 4,
+        "fp": 7,
+        "fn": 160,
+        "precision": 0.36363636363636365,
+        "recall": 0.024390243902439025,
+        "f1": 0.045714285714285714
+      },
+      "joint_evidence": {
+        "tp": 3,
+        "fp": 9,
+        "fn": 165,
+        "precision": 0.25,
+        "recall": 0.017857142857142856,
+        "f1": 0.03333333333333333
+      }
+    },
+    "f1_intervals": {
+      "aspect_sentiment": {
+        "low": 0.011560693641618497,
+        "high": 0.08383233532934131,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      },
+      "joint_evidence": {
+        "low": 0.0,
+        "high": 0.06521739130434782,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      }
+    },
+    "unambiguous_sensitivity": {
+      "reviews": 60,
+      "metrics": {
+        "aspect": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 156,
+          "precision": 0.45454545454545453,
+          "recall": 0.031055900621118012,
+          "f1": 0.05813953488372093
+        },
+        "aspect_sentiment": {
+          "tp": 4,
+          "fp": 7,
+          "fn": 160,
+          "precision": 0.36363636363636365,
+          "recall": 0.024390243902439025,
+          "f1": 0.045714285714285714
+        },
+        "joint_evidence": {
+          "tp": 3,
+          "fp": 9,
+          "fn": 165,
+          "precision": 0.25,
+          "recall": 0.017857142857142856,
+          "f1": 0.03333333333333333
+        }
+      }
+    },
+    "by_equipment_group": {
+      "snowboard": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "treadmill": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 16,
+            "precision": 0.5,
+            "recall": 0.1111111111111111,
+            "f1": 0.18181818181818182
+          },
+          "aspect_sentiment": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 18,
+            "precision": 0.25,
+            "recall": 0.05263157894736842,
+            "f1": 0.08695652173913043
+          },
+          "joint_evidence": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 19,
+            "precision": 0.2,
+            "recall": 0.05,
+            "f1": 0.08
+          }
+        }
+      },
+      "elliptical": {
+        "reviews": 9,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "basketball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.25,
+            "recall": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          },
+          "aspect_sentiment": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.25,
+            "recall": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          },
+          "joint_evidence": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.25,
+            "recall": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          }
+        }
+      },
+      "volleyball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 14,
+            "precision": 1.0,
+            "recall": 0.06666666666666667,
+            "f1": 0.125
+          },
+          "aspect_sentiment": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 14,
+            "precision": 1.0,
+            "recall": 0.06666666666666667,
+            "f1": 0.125
+          },
+          "joint_evidence": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 14,
+            "precision": 1.0,
+            "recall": 0.06666666666666667,
+            "f1": 0.125
+          }
+        }
+      },
+      "table_tennis_racket": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "tennis_racket": {
+        "reviews": 4,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "sports_apparel": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "bicycle": {
+        "reviews": 5,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "badminton_racket": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 4,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857142857142857
+          },
+          "aspect_sentiment": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 4,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857142857142857
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "exercise_bike": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "conditional_sentiment": {
+      "accuracy": 1.0,
+      "matched": 3,
+      "gold_mentions": 168,
+      "confusion": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 3,
+          "neutral": 0
+        },
+        "neutral": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0
+        }
+      },
+      "meaning": "Conditional on correctly named property and overlapping evidence; not end-to-end accuracy"
+    },
+    "conditional_product_scope": {
+      "accuracy": null,
+      "matched": 0,
+      "gold_occurrences": 167,
+      "confusion": {
+        "current": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "other": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "unclear": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        }
+      },
+      "meaning": "Only annotated occurrences aligned to a proposed span; missing spans penalized by end-to-end recall"
+    },
+    "grouping": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 67,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold_mentions_matched": 7,
+      "gold_mentions": 168,
+      "meaning": "Cross-review pairs within each product; missing gold pairs count as FN; unmatched hallucinations covered by main metrics"
+    },
+    "topic_scores": {
+      "mae": null,
+      "matched_topics": 0,
+      "gold_topics": 116,
+      "comparison": [],
+      "meaning": "Matched, uniquely named topics only; report coverage alongside MAE"
+    },
+    "technical_grounding": {
+      "exact_source_mentions": 15,
+      "predicted_mentions": 15,
+      "rate": 1.0,
+      "nonempty_conclusions": 0,
+      "semantic_conclusion_accuracy_measured": false
+    },
+    "review_errors": 56,
+    "by_product": {
+      "B000JJZLQU": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 14,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 14,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B01MRNXXYQ": {
+        "aspect": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 16,
+          "precision": 0.5,
+          "recall": 0.1111111111111111,
+          "f1": 0.18181818181818182
+        },
+        "aspect_sentiment": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 18,
+          "precision": 0.25,
+          "recall": 0.05263157894736842,
+          "f1": 0.08695652173913043
+        },
+        "joint_evidence": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 19,
+          "precision": 0.2,
+          "recall": 0.05,
+          "f1": 0.08
+        }
+      },
+      "B0BZGXMC87": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 23,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B000IXWWIC": {
+        "aspect": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        },
+        "aspect_sentiment": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        },
+        "joint_evidence": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        }
+      },
+      "B008AQO5ZM": {
+        "aspect": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 14,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "aspect_sentiment": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 14,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        },
+        "joint_evidence": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 14,
+          "precision": 1.0,
+          "recall": 0.06666666666666667,
+          "f1": 0.125
+        }
+      },
+      "B079LV4ZY4": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B08WMMNZF8": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B09N36PP5B": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B0B2NQMCXM": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B00JR7UFWU": {
+        "aspect": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857
+        },
+        "aspect_sentiment": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B013OWDR3C": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B017WDR7CG": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "limits": [
+      "AI labels can be wrong; CI does not cover reference bias",
+      "Aliases and annotation granularity were frozen before inference",
+      "Evidence metric uses strict span IoU>=0.5; valid alternative boundaries can be penalized",
+      "Aspect/polarity pair F1 alone does not certify correct evidence or referent; also inspect joint F1 and scope",
+      "Short/medium reviews; five reviews/product; no guarantee for all future products",
+      "No training or activation in this notebook"
+    ]
+  },
+  "original_fine_properties": {
+    "reference_type": "Source-first AI reference, not independent human gold",
+    "reviews": 60,
+    "products": 12,
+    "statuses": {
+      "done": 18,
+      "failed": 42
+    },
+    "metrics": {
+      "aspect": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 167,
+        "precision": 0.08333333333333333,
+        "recall": 0.005952380952380952,
+        "f1": 0.011111111111111112
+      },
+      "aspect_sentiment": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 168,
+        "precision": 0.08333333333333333,
+        "recall": 0.005917159763313609,
+        "f1": 0.011049723756906077
+      },
+      "joint_evidence": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 169,
+        "precision": 0.08333333333333333,
+        "recall": 0.0058823529411764705,
+        "f1": 0.01098901098901099
+      }
+    },
+    "exact_names_no_aliases": {
+      "aspect": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 167,
+        "precision": 0.08333333333333333,
+        "recall": 0.005952380952380952,
+        "f1": 0.011111111111111112
+      },
+      "aspect_sentiment": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 168,
+        "precision": 0.08333333333333333,
+        "recall": 0.005917159763313609,
+        "f1": 0.011049723756906077
+      },
+      "joint_evidence": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 169,
+        "precision": 0.08333333333333333,
+        "recall": 0.0058823529411764705,
+        "f1": 0.01098901098901099
+      }
+    },
+    "f1_intervals": {
+      "aspect_sentiment": {
+        "low": 0.0,
+        "high": 0.03488372093023256,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      },
+      "joint_evidence": {
+        "low": 0.0,
+        "high": 0.03488372093023256,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      }
+    },
+    "unambiguous_sensitivity": {
+      "reviews": 60,
+      "metrics": {
+        "aspect": {
+          "tp": 1,
+          "fp": 11,
+          "fn": 167,
+          "precision": 0.08333333333333333,
+          "recall": 0.005952380952380952,
+          "f1": 0.011111111111111112
+        },
+        "aspect_sentiment": {
+          "tp": 1,
+          "fp": 11,
+          "fn": 168,
+          "precision": 0.08333333333333333,
+          "recall": 0.005917159763313609,
+          "f1": 0.011049723756906077
+        },
+        "joint_evidence": {
+          "tp": 1,
+          "fp": 11,
+          "fn": 169,
+          "precision": 0.08333333333333333,
+          "recall": 0.0058823529411764705,
+          "f1": 0.01098901098901099
+        }
+      }
+    },
+    "by_equipment_group": {
+      "snowboard": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "treadmill": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "elliptical": {
+        "reviews": 9,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "basketball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.25,
+            "recall": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          },
+          "aspect_sentiment": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.25,
+            "recall": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          },
+          "joint_evidence": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.25,
+            "recall": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          }
+        }
+      },
+      "volleyball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "table_tennis_racket": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "tennis_racket": {
+        "reviews": 4,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "sports_apparel": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "bicycle": {
+        "reviews": 5,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "badminton_racket": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "exercise_bike": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "aspect_sentiment": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "joint_evidence": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      }
+    },
+    "conditional_sentiment": {
+      "accuracy": 1.0,
+      "matched": 1,
+      "gold_mentions": 170,
+      "confusion": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0
+        },
+        "neutral": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0
+        }
+      },
+      "meaning": "Conditional on correctly named property and overlapping evidence; not end-to-end accuracy"
+    },
+    "conditional_product_scope": {
+      "accuracy": null,
+      "matched": 0,
+      "gold_occurrences": 167,
+      "confusion": {
+        "current": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "other": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "unclear": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        }
+      },
+      "meaning": "Only annotated occurrences aligned to a proposed span; missing spans penalized by end-to-end recall"
+    },
+    "grouping": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold_mentions_matched": 0,
+      "gold_mentions": 170,
+      "meaning": "No fine-property resolver in this new task; report original fine pair/joint F1, not this placeholder grouping value.",
+      "not_measured": true
+    },
+    "topic_scores": {
+      "mae": null,
+      "matched_topics": 0,
+      "gold_topics": 134,
+      "comparison": [],
+      "meaning": "Matched, uniquely named topics only; report coverage alongside MAE"
+    },
+    "technical_grounding": {
+      "exact_source_mentions": 15,
+      "predicted_mentions": 15,
+      "rate": 1.0,
+      "nonempty_conclusions": 0,
+      "semantic_conclusion_accuracy_measured": false
+    },
+    "review_errors": 57,
+    "by_product": {
+      "B000JJZLQU": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B01MRNXXYQ": {
+        "aspect": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 21,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 21,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 21,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B0BZGXMC87": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 23,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B000IXWWIC": {
+        "aspect": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        },
+        "aspect_sentiment": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        },
+        "joint_evidence": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        }
+      },
+      "B008AQO5ZM": {
+        "aspect": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B079LV4ZY4": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B08WMMNZF8": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B09N36PP5B": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B0B2NQMCXM": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B00JR7UFWU": {
+        "aspect": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B013OWDR3C": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "B017WDR7CG": {
+        "aspect": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "aspect_sentiment": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "joint_evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "limits": [
+      "AI labels can be wrong; CI does not cover reference bias",
+      "Aliases and annotation granularity were frozen before inference",
+      "Evidence metric uses strict span IoU>=0.5; valid alternative boundaries can be penalized",
+      "Aspect/polarity pair F1 alone does not certify correct evidence or referent; also inspect joint F1 and scope",
+      "Short/medium reviews; five reviews/product; no guarantee for all future products",
+      "No training or activation in this notebook"
+    ]
+  },
+  "coarse_task_declared_separately": true,
+  "reference_role": "consumed_development_AI",
+  "test_read": false
+}

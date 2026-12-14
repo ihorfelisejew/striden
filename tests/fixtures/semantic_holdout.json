@@ -1,0 +1,31 @@
+{
+  "role": "Authored held-out synonym and hard-negative pairs; not an independent human-labelled customer benchmark",
+  "positive": [
+    ["ball air leakage", "ball air leak"],
+    ["inflation retention", "pressure retention"],
+    ["zipper smoothness", "ease of operating zipper"],
+    ["handle padding", "cushioning on handle"],
+    ["shoe grip", "outsole traction"],
+    ["waterproofing", "water ingress protection"],
+    ["frame solidity", "frame rigidity"],
+    ["seat comfort", "sitting comfort"],
+    ["device portability", "ease of carrying device"],
+    ["product lifespan", "product longevity"],
+    ["customer assistance", "customer support"],
+    ["mesh ventilation", "mesh breathability"]
+  ],
+  "negative": [
+    ["seat comfort", "seat height"],
+    ["zipper smoothness", "zipper durability"],
+    ["frame rigidity", "frame weight"],
+    ["ball air retention", "ball flight"],
+    ["outsole traction", "outsole wear resistance"],
+    ["handle padding", "handle diameter"],
+    ["waterproofing", "moisture wicking"],
+    ["device portability", "device stability"],
+    ["customer support", "delivery speed"],
+    ["mesh breathability", "mesh softness"],
+    ["noise level", "sound quality"],
+    ["pressure accuracy", "pressure capacity"]
+  ]
+}

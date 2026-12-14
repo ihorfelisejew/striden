@@ -1,0 +1,55 @@
+{
+  "source_url": "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/raw/review_categories/Clothing_Shoes_and_Jewelry.jsonl",
+  "source_revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+  "max_rows": 100000,
+  "scanned_rows": 100000,
+  "bytes_read": 60048885,
+  "selection": "First bounded source prefix; English-text screen; unique normalized text; valid source1..5 star ratings",
+  "products": {
+    "B00XA01UQK": [
+      {
+        "id": "raw-Clothing_Shoes_and_Jewelry-11320",
+        "text": "Were these to work the first day I got them. On my feet for eight hours. I did put my orthotic in my shoes. So I had to order a wider size. They are very comfortable I’m thinking of ordering another pair. May be a little smaller this time so I don’t have to use my orthotic all the time.",
+        "rating": 5,
+        "title": null,
+        "author": null,
+        "source_line": 11320,
+        "source_revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+        "source_category": "Clothing_Shoes_and_Jewelry"
+      },
+      {
+        "id": "raw-Clothing_Shoes_and_Jewelry-27137",
+        "text": "I have been wearing these sneckers for years. The doctor recommended them. And I never stopped. Being a diabetic. I need a good shoe without pain. This one is awesome one",
+        "rating": 5,
+        "title": null,
+        "author": null,
+        "source_line": 27137,
+        "source_revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+        "source_category": "Clothing_Shoes_and_Jewelry"
+      },
+      {
+        "id": "raw-Clothing_Shoes_and_Jewelry-31581",
+        "text": "Took a chance and ordered online. Best decision made. Only issue- I ordered 1/2 size too big because of other comments. Shoes are comfy, hold up very well for the work I do and yes! I will deff be reordering them when needed.",
+        "rating": 4,
+        "title": null,
+        "author": null,
+        "source_line": 31581,
+        "source_revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+        "source_category": "Clothing_Shoes_and_Jewelry"
+      },
+      {
+        "id": "raw-Clothing_Shoes_and_Jewelry-33129",
+        "text": "These shows are very comfortable to wear.They cushion your feet well and have very good support!!\nThey feel great on your feet and it feels like your walking on air!!!\nYou definetly want this show and if it's not Sketchers you'll be missing out!!!",
+        "rating": 5,
+        "title": null,
+        "author": null,
+        "source_line": 33129,
+        "source_revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+        "source_category": "Clothing_Shoes_and_Jewelry"
+      }
+    ]
+  },
+  "counts": {
+    "B00XA01UQK": 4
+  }
+}

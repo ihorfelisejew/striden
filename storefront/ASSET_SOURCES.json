@@ -1,0 +1,351 @@
+{
+  "retrieved_on": "2026-12-08",
+  "purpose": "Local academic storefront prototype",
+  "price_policy": "USD estimates supplied for demonstration; not live offers or sale-price claims",
+  "review_source": "storefront/catalog.json.review_sources (pinned original Amazon Reviews2023 source prefixes)",
+  "review_policy": "Source texts and original1..5star ratings; no invented authors or ratings; actual imported counts, not complete marketplace totals",
+  "derived_assets": [
+    {
+      "file": "collection-training.jpg",
+      "copied_from": "hero-training.jpg",
+      "sha256": "cc802abf7e868e253b2fe1b5f9a1c5a3bdd3c85d19e1df5cf95ec8c8fd91a1ac"
+    },
+    {
+      "file": "collection-court.jpg",
+      "copied_from": "hero-court.jpg",
+      "sha256": "0a6487f8cc67d80cfbfb560eff32535a10bf49b4a89a0cc72dacc118dd00a4d1"
+    },
+    {
+      "file": "collection-movement.jpg",
+      "copied_from": "hero-running.jpg",
+      "sha256": "691dade482d9b2963c3411a5ae90e3b7735e1c62ca2f28b171f6047b15fadccc"
+    }
+  ],
+  "assets": [
+    {
+      "file": "product-B09QV98XHT.jpg",
+      "url": "https://i.ebayimg.com/images/g/JNYAAOSwoa1hxyZh/s-l1200.jpg",
+      "source_page": "https://www.ebay.com/itm/393823169170",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "523414631bb5c5d4526317418740d9ec70e13c1df8e574ea0c38b1244fdd4cbc",
+      "bytes": 137268,
+      "dimensions": [
+        826,
+        799
+      ]
+    },
+    {
+      "file": "product-B00XA01UQK.jpg",
+      "url": "https://m.media-amazon.com/images/I/71ZS1K7N6pL._AC_UL1500_.jpg",
+      "source_page": "https://huggingface.co/datasets/smartcat/Amazon_Clothing_Shoes_and_Jewelry_2023/viewer/default/train",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "301f736e36f842f8998c400554eba9f6bfed1061feff9300d583f1cfc61954d7",
+      "bytes": 242143,
+      "dimensions": [
+        1400,
+        1013
+      ]
+    },
+    {
+      "file": "product-B00G44X9D6.jpg",
+      "url": "https://media-www.canadiantire.ca/product/playing/exercise/exercise-equipment/3997788/marcy-flat-bench-sb-315-b13b5ef2-0914-497f-b1b6-717e21cbcf21.png?imdensity=1&imwidth=1244",
+      "source_page": "https://www.canadiantire.ca/en/pdp/marcy-sb-315-flat-utility-bench-for-weight-training-3997788p.html",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "1227660f36b62429c923c7fbf451f5ab6de0442d298fdc5f3579792eb81eade6",
+      "bytes": 63796,
+      "dimensions": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "file": "product-B01MU6VBOH.jpg",
+      "url": "https://akn-barcin.a-cdn.akinoncloud.com/products/2020/01/13/115150/ba7536db-7e49-4fa9-9ffb-2f9d80bf141d.jpg",
+      "source_page": "https://www.barcin.com/adidas-capitano-futbol-topu-beyaz-turuncu-siyah/",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "a9a5a3029127a3e7434bca7c07d3c30c673d46243fb3cf44858a49dc1c66146a",
+      "bytes": 342584,
+      "dimensions": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "file": "product-B000GC9ASU.jpg",
+      "url": "https://www.allvolleyball.com/cdn/shop/files/volleyballs-tachikara-SV5WSC-powder-blue-white-silver-gray1.jpg?v=1744990909&width=1214",
+      "source_page": "https://www.allvolleyball.com/products/tachikara-sv5wsc-3-color-volleyball",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "fdfdf6bfa97d3019c4f4acd2d8a0471d06a9299435648297fa1015c54551b9d7",
+      "bytes": 40993,
+      "dimensions": [
+        600,
+        600
+      ]
+    },
+    {
+      "file": "product-B09MJKJYLQ.jpg",
+      "url": "https://m.media-amazon.com/images/I/71jLXixbu7L.jpg",
+      "source_page": "https://www.allsportsoutlet.com/product/fit-simplify-resistance-loop-bands-set-with-instruction-guide-all-sports-outlet/",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "17e8e3e6e06e018ed6e4a6d677e0be92efe12b4deaf6a4adb64633aa6d57c7c9",
+      "bytes": 169918,
+      "dimensions": [
+        1400,
+        1220
+      ]
+    },
+    {
+      "file": "product-B09BPDC4L2.jpg",
+      "url": "https://m.media-amazon.com/images/I/61RC0g%2B8CfS.jpg",
+      "source_page": "https://snapklik.com/en-ca/product/head-speed-kids-tennis-racquet-beginners-pre-strung-head-light-balance-jr-racket-19-inch-green/09ZZ4P176XZ05",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "744fff256bb5d05be09b80032b5d9c140938d7768af902bc265ce1ecc007d6b4",
+      "bytes": 153230,
+      "dimensions": [
+        571,
+        1400
+      ]
+    },
+    {
+      "file": "product-B074TFG74X.jpg",
+      "url": "https://i.ebayimg.com/images/g/dLcAAeSwS5JoucdM/s-l1200.jpg",
+      "source_page": "https://www.ebay.com/itm/357569672270",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "2199fa53bbc3538e1b73cf1b61fe47bc78e0d86c93238fcf7be8fed49f142da0",
+      "bytes": 204078,
+      "dimensions": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "file": "product-B01IMPAKEA.jpg",
+      "url": "https://m.media-amazon.com/images/I/61d4epHO4VL._AC_SL3840_.jpg",
+      "source_page": "https://www.desertcart.in/products/32274338-mapol-4-star-professional-ping-pong-paddle-advanced-training-racket",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "6b88c5b8feed16fc479a2711a73bb30b8e1a6ee9e321b3b22f2440f64778bf1d",
+      "bytes": 90311,
+      "dimensions": [
+        911,
+        1000
+      ]
+    },
+    {
+      "file": "product-B0BYBKRLCY.jpg",
+      "url": "https://target.scene7.com/is/image/Target/GUEST_9a1fcd9a-457b-4613-8f8a-1da87a218b2f?fmt=jpg&wid=1200",
+      "source_page": "https://www.target.com/p/-/A-15666264",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "f8ff6e9c271336111ea1b6fd5a70e17cafdb215b587e64f5b7b724d86a54cbc6",
+      "bytes": 248669,
+      "dimensions": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "file": "product-B07WV3CDPS.jpg",
+      "url": "https://media.walkjogrun.net/wp-content/uploads/bfi_thumb/Screen-Shot-2020-04-20-at-10.55.16-AM-6ure77h24hxqgla4te1gqdqlb2y8bnp4tcr0c48ligd.png",
+      "source_page": "https://www.walkjogrun.net/best-workout-leggings-with-pockets/",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "43bafb5c955c91d7180c856d85db595974b09dd208ab7c61b4610fc32634227a",
+      "bytes": 46500,
+      "dimensions": [
+        662,
+        966
+      ]
+    },
+    {
+      "file": "product-B089YH7QHL.jpg",
+      "url": "https://goplusus.com/cdn/shop/products/SP37913US-NY_535x.jpg?v=1693988532",
+      "source_page": "https://www.goplusus.com/products/goplus-2-in-1-under-desk-treadmill-2-25hp-superfit-folding-treadmill-with-touch-panel-control-treadmills-for-home-office",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "c94310a16049326764341edaf02413ad941925ed27f7cef2c29962569add7c8d",
+      "bytes": 41333,
+      "dimensions": [
+        535,
+        535
+      ]
+    },
+    {
+      "file": "product-B0C2Z2JZGB.jpg",
+      "url": "https://m.media-amazon.com/images/I/41VwU28dJOL.jpg",
+      "source_page": "https://katynel.com/magnetic-indoor-cycling-bike/",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "1c4e9a232544525ed7e82f950d0c9b47a9293f29b2aa61b3935aebee83b25c1b",
+      "bytes": 35197,
+      "dimensions": [
+        500,
+        500
+      ]
+    },
+    {
+      "file": "product-B009QXP77I.jpg",
+      "url": "https://m.media-amazon.com/images/I/71Xr8P3IOhL.jpg",
+      "source_page": "https://device.report/sunny/sf-rw1205",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "279c711bbcc501d0721e4e13bad00fef6f9f72a34d2230ae6007af0efa8c593f",
+      "bytes": 132855,
+      "dimensions": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "file": "product-B00224BE8O.jpg",
+      "url": "https://sunnyhealthfitness.com/cdn/shop/files/sunny-health-fitness-ellipticals-air-walk-trainer-SF-E902-02_750x.jpg?v=1736462743",
+      "source_page": "https://sunnyhealthfitness.com/blogs/assembly-guides/sf-e902",
+      "type": "product_photo",
+      "identity": "Same named model/family; representative colour and size variant",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "af48f9cca5a29834cbcdbe9cc0b6daa28b2328d35d5ec8fa7a623e8e246d66c4",
+      "bytes": 30980,
+      "dimensions": [
+        750,
+        750
+      ]
+    },
+    {
+      "file": "product-B00G44X9D6-detail.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0742/4629/1692/files/Utility_Flat_Bench_Marcy_SB-315_-_Construction__01849.jpg",
+      "source_page": "https://www.marcypro.com/products/utility-flat-bench-marcy-sb-315",
+      "type": "product_photo",
+      "identity": "Same named model/family, additional manufacturer product view",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "197bc542f58b6c4c42f6e4ee6efe16734e10a14bbc567b43c935d7256f5f769c",
+      "bytes": 189219,
+      "dimensions": [
+        1279,
+        1280
+      ]
+    },
+    {
+      "file": "product-B074TFG74X-detail.jpg",
+      "url": "https://images-na.ssl-images-amazon.com/images/I/817nkCUkF-L.jpg",
+      "source_page": "https://fado.vn/us/amazon/senston-n80-badminton-racket-carbon-fiber-badminton-racquet-single-professional-badminton-racket-5u-B00W3GEGP4.html",
+      "type": "product_photo",
+      "identity": "Same named model/family, additional manufacturer product view",
+      "rights": "Retailer/manufacturer image; local academic prototype, commercial redistribution permission not established",
+      "sha256": "cf1d65c3d7ce7fe0ccbe065bcad40c59ce7928776752fed82ef1bdff46acc660",
+      "bytes": 435152,
+      "dimensions": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "file": "hero-training.jpg",
+      "url": "https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "source_page": "https://www.pexels.com/photo/person-holding-barbell-841130/",
+      "photographer": "Victor Freitas",
+      "type": "lifestyle",
+      "rights": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "sha256": "cc802abf7e868e253b2fe1b5f9a1c5a3bdd3c85d19e1df5cf95ec8c8fd91a1ac",
+      "bytes": 983416,
+      "dimensions": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "file": "hero-court.jpg",
+      "url": "https://images.unsplash.com/photo-1789978447824-cf920e193ad5?auto=format&fit=crop&fm=jpg&q=85&w=2400",
+      "source_page": "https://unsplash.com/photos/basketball-players-on-outdoor-night-court-n8wgIZxlM_o",
+      "photographer": "Olya Brunelli",
+      "type": "lifestyle",
+      "rights": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "sha256": "0a6487f8cc67d80cfbfb560eff32535a10bf49b4a89a0cc72dacc118dd00a4d1",
+      "bytes": 679094,
+      "dimensions": [
+        1600,
+        2400
+      ]
+    },
+    {
+      "file": "hero-running.jpg",
+      "url": "https://images.unsplash.com/photo-1744060204728-f68e434a3edf?auto=format&fit=crop&fm=jpg&q=85&w=2400",
+      "source_page": "https://unsplash.com/photos/a-runner-sprints-on-a-track-in-the-golden-sunlight-1-nuy7fD3fw",
+      "photographer": "Jorge Alberto Vega Barrera",
+      "type": "lifestyle",
+      "rights": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "sha256": "691dade482d9b2963c3411a5ae90e3b7735e1c62ca2f28b171f6047b15fadccc",
+      "bytes": 1033900,
+      "dimensions": [
+        1920,
+        2400
+      ]
+    },
+    {
+      "file": "collection-racket.jpg",
+      "url": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fm=jpg&q=85&w=1600",
+      "source_page": "https://unsplash.com/",
+      "photographer": "Unsplash contributor, photo-1554068865-24cecd4e34b8",
+      "type": "lifestyle",
+      "rights": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "sha256": "143bcd37ad19ccc93e3a3e0fac05a3f0588589b7775386e1f8ea626a1181c9fb",
+      "bytes": 483272,
+      "dimensions": [
+        1600,
+        1067
+      ]
+    },
+    {
+      "file": "barlow-condensed-bold.ttf",
+      "url": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2_3E.ttf",
+      "source_page": "https://fonts.google.com/",
+      "type": "font",
+      "rights": "Google Fonts open font distribution; see font family license before redistribution",
+      "sha256": "7dde307fa887fc65ff5830cfada77a7decc5dae8d3c816c9d39ba3f1af1c4ed7",
+      "bytes": 87120
+    },
+    {
+      "file": "dm-sans-regular.ttf",
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf",
+      "source_page": "https://fonts.google.com/",
+      "type": "font",
+      "rights": "Google Fonts open font distribution; see font family license before redistribution",
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+      "bytes": 48280
+    },
+    {
+      "file": "dm-sans-bold.ttf",
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf",
+      "source_page": "https://fonts.google.com/",
+      "type": "font",
+      "rights": "Google Fonts open font distribution; see font family license before redistribution",
+      "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211",
+      "bytes": 48200
+    }
+  ]
+}

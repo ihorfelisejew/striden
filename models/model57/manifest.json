@@ -1,0 +1,40 @@
+{
+  "version": "model57-clean-runtime-v1",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter_directory": "models/model57",
+  "adapter_files": {
+    "adapter_config.json": "d4d98d02c634e958778cbdcd69066ae2d87e900e59b7044f1f3f7fa2d3be8cb4",
+    "adapter_model.safetensors": "ff63ad2663b71fec262d85e1985e37991a887aae415a193f2e12d124f9f603c3",
+    "chat_template.jinja": "0ab115e84509e86db2bb05a63edf63778ae7fe624972cdfa982b1e59053d6710",
+    "README.md": "833350230a1599060ba1d87743ea747d06f1db5f36ee7827c6bd26182e65672a",
+    "task_config.json": "ddce9864df60129a9bab950765226e468ecb93a9ef1e6eaa55cad463cf6cc040",
+    "tokenizer.json": "79cb3c783570f1b8fe73b9ed530ae50cae9ce4b6344c0b5edefc50478847eaa4",
+    "tokenizer_config.json": "9ce680237552050e454727a9f7f78108e3958467f788b3868e65eba10a61b4ed"
+  },
+  "base_directory": "models/base_cache/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+  "base_sizes": {
+    "config.json": 727,
+    "generation_config.json": 238,
+    "merges.txt": 1671839,
+    "model-00001-of-00003.safetensors": 3957900840,
+    "model-00002-of-00003.safetensors": 3987450520,
+    "model-00003-of-00003.safetensors": 99630640,
+    "model.safetensors.index.json": 32819,
+    "tokenizer.json": 11422654,
+    "tokenizer_config.json": 9377,
+    "verified_download.json": 1792,
+    "vocab.json": 2776833
+  },
+  "dimensions_sha256": "d4c8e4510e16a9c68b05b414f8a93a2447e03c446d295a5579b7772ebe5d1f8b",
+  "contract": "stable-dimension-fine-property-evidence-v2",
+  "max_sequence_length": 3072,
+  "max_new_tokens": 768,
+  "metrics": {
+    "stable_joint_f1": 0.6540880503144654,
+    "fine_joint_f1": 0.4875,
+    "stable_pair_f1": 0.7612903225806451
+  },
+  "reference": "Consumed AI DEV; not an independent human test",
+  "original_weights_unchanged": true
+}

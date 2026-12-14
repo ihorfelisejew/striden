@@ -1,0 +1,26 @@
+<aside id="aspect-analysis" class="analysis-column" aria-label="Aspect-based product analysis" data-analysis-url="{% url 'store:analysis_status' product.slug %}" data-analysis-version="{{ analysis_revision }}" data-analysis-pending="{{ pending_review_count }}">
+  <div class="analysis-panel">
+    <div class="analysis-panel-heading"><span class="eyebrow">REVIEW INSIGHTS</span><h3>Aspect analysis</h3></div>
+    {% if absa_insights %}
+      <p class="absa-coverage">AI analysis of {{ absa_insights.coverage.analyzed }} / {{ absa_insights.coverage.total }} reviews{% if absa_insights.status == 'partial' %} · Partial coverage{% endif %}{% if absa_insights.coverage.failed %} · {{ absa_insights.coverage.failed }} excluded{% endif %}<span class="sr-only">{{ absa_insights.coverage.processed }} / {{ absa_insights.coverage.total }} reviews processed{% if absa_insights.status != 'partial' %} · Processing complete{% endif %}</span></p>
+      {% if pending_review_count %}<p class="analysis-pending" role="status">{{ pending_review_count }} review{{ pending_review_count|pluralize }} awaiting analysis. Results update automatically.</p>{% endif %}
+      <div class="aspect-rating-list">
+        {% for topic in absa_insights.summary.topics %}
+          <article class="aspect-rating-row">
+            <div class="aspect-rating-heading"><h3>{{ topic.name|capfirst }}</h3><span class="aspect-review-count">({{ topic.review_count }} review{{ topic.review_count|pluralize }})</span></div>
+            <div class="aspect-rating-value" aria-label="Aspect sentiment score, not customer stars">
+              <span class="rating-stars" aria-hidden="true"><span>★★★★★</span><span style="width:{{ topic.score_percent }}%">★★★★★</span></span>
+              <span class="aspect-score">{% if topic.score != None %}{{ topic.score|floatformat:1 }}<small>/ 5</small>{% else %}—{% endif %}</span>
+            </div>
+            <p class="aspect-complaint {% if not topic.negative_reviews %}no-complaint{% endif %}">{% if not topic.negative_reviews %}No complaints identified.{% elif 'does not establish' in topic.complaint_text %}The specific issue needs clarification.{% else %}{{ topic.complaint_text }}{% endif %}</p>
+            {% if topic.evidence %}<details class="aspect-evidence"><summary>Supporting reviews</summary>
+              {% if topic.review_votes %}<p class="aspect-vote-counts">{{ topic.tone_counts.positive }} positive · {{ topic.tone_counts.negative }} negative · {{ topic.tone_counts.neutral }} neutral · {{ topic.tone_counts.mixed }} mixed</p>{% endif %}
+              {% for evidence in topic.evidence %}<blockquote>“{{ evidence.quote }}”<span>{{ evidence.sentiment|capfirst }} · <a href="{{ evidence.source_url }}">Read full review</a></span></blockquote>{% endfor %}
+            </details>{% endif %}
+          </article>
+        {% empty %}<p>No specific aspects were identified.</p>{% endfor %}
+      </div>
+      <p class="aspect-footnote" title="Each review contributes once: positive = 5, negative = 1, neutral or mixed = 3. Interpretations may be incorrect; check the source reviews.">Aspect scores reflect sentiment, not customer stars.</p>
+    {% else %}<p class="analysis-empty">Aspect insights will appear when an analysis is available.</p>{% endif %}
+  </div>
+</aside>

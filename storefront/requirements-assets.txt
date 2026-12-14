@@ -1,0 +1,3 @@
+# Optional: only to re-download public catalogue photos and review excerpts.
+requests>=2.31
+Pillow>=10

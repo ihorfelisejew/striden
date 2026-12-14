@@ -1,0 +1,8 @@
+# Model57 inference and its notebook. Existing CUDA krm_library is supported.
+# Install CUDA-enabled torch for the actual GPU; keep the existing CUDA build.
+torch>=2.6
+transformers==5.17.0
+peft==0.20.0
+bitsandbytes==0.50.2
+accelerate==1.15.0
+ipykernel>=6

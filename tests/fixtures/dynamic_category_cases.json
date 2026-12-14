@@ -1,0 +1,19 @@
+{
+  "product_title": "Adjustable hand gripper",
+  "product_type": "hand gripper",
+  "role": "Controlled functional inputs authored before inference; not customer reviews or an independent ML test set",
+  "cases": [
+    {"id":"dynamic-01","text":"The handle feels comfortable in my hand.","concept":"handle_comfort","expected_new":true},
+    {"id":"dynamic-02","text":"The handle feels comfortable in my hand.","concept":"handle_comfort","expected_new":false},
+    {"id":"dynamic-03","text":"The resistance dial is difficult to turn.","concept":"dial_operation","expected_new":true},
+    {"id":"dynamic-04","text":"The resistance dial turns smoothly.","concept":"dial_operation","expected_new":false},
+    {"id":"dynamic-05","text":"The grip has a strong chemical smell.","concept":"chemical_odor","expected_new":true},
+    {"id":"dynamic-06","text":"The spring squeaks loudly during each squeeze.","concept":"spring_noise","expected_new":true},
+    {"id":"dynamic-07","text":"The spring broke after two workouts.","concept":"spring_durability","expected_new":true},
+    {"id":"dynamic-08","text":"Holding the handle remains comfortable during long sets.","concept":"handle_comfort","expected_new":false},
+    {"id":"dynamic-09","text":"The storage pouch is missing from the box.","concept":"package_completeness","expected_new":true},
+    {"id":"dynamic-10","text":"The handles are not comfortable during long sets.","concept":"handle_comfort","expected_new":false},
+    {"id":"dynamic-11","text":"My old gripper had comfortable handles, but I have not tried this one yet.","concept":null,"expected_new":false},
+    {"id":"dynamic-12","text":"The box arrived today. I have not used the gripper yet.","concept":null,"expected_new":false}
+  ]
+}

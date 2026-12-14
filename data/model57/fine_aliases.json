@@ -1,0 +1,69 @@
+{
+  "ease of assembly": [
+    "assembly ease",
+    "assembly difficulty",
+    "assembly"
+  ],
+  "ease of installation": [
+    "installation ease",
+    "installation difficulty",
+    "installation"
+  ],
+  "material softness": [
+    "softness"
+  ],
+  "perceived build quality": [
+    "build quality",
+    "construction quality"
+  ],
+  "price": [
+    "purchase price",
+    "affordability"
+  ],
+  "operating noise": [
+    "noise level",
+    "noise"
+  ],
+  "odor": [
+    "smell",
+    "product smell"
+  ],
+  "inflation effort": [
+    "inflation ease",
+    "ease of inflation"
+  ],
+  "deflation effort": [
+    "deflation ease",
+    "ease of deflation"
+  ],
+  "product weight": [
+    "weight"
+  ],
+  "field of view": [
+    "field of vision"
+  ],
+  "instruction clarity": [
+    "instruction usefulness"
+  ],
+  "air retention": [
+    "inflation retention"
+  ],
+  "value for money": [
+    "value for price"
+  ],
+  "seating comfort": [
+    "seat comfort"
+  ],
+  "battery runtime": [
+    "battery life"
+  ],
+  "color accuracy": [
+    "color correspondence"
+  ],
+  "string durability": [
+    "string life"
+  ],
+  "grip security": [
+    "grip traction"
+  ]
+}

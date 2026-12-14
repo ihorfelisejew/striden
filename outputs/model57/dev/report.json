@@ -1,0 +1,1642 @@
+{
+  "stable_dimensions": {
+    "reference_type": "Source-first AI reference, not independent human gold",
+    "reviews": 60,
+    "products": 12,
+    "statuses": {
+      "done": 60
+    },
+    "metrics": {
+      "aspect": {
+        "tp": 118,
+        "fp": 26,
+        "fn": 43,
+        "precision": 0.8194444444444444,
+        "recall": 0.7329192546583851,
+        "f1": 0.7737704918032787
+      },
+      "aspect_sentiment": {
+        "tp": 118,
+        "fp": 28,
+        "fn": 46,
+        "precision": 0.8082191780821918,
+        "recall": 0.7195121951219512,
+        "f1": 0.7612903225806451
+      },
+      "joint_evidence": {
+        "tp": 104,
+        "fp": 46,
+        "fn": 64,
+        "precision": 0.6933333333333334,
+        "recall": 0.6190476190476191,
+        "f1": 0.6540880503144654
+      }
+    },
+    "exact_names_no_aliases": {
+      "aspect": {
+        "tp": 118,
+        "fp": 26,
+        "fn": 43,
+        "precision": 0.8194444444444444,
+        "recall": 0.7329192546583851,
+        "f1": 0.7737704918032787
+      },
+      "aspect_sentiment": {
+        "tp": 118,
+        "fp": 28,
+        "fn": 46,
+        "precision": 0.8082191780821918,
+        "recall": 0.7195121951219512,
+        "f1": 0.7612903225806451
+      },
+      "joint_evidence": {
+        "tp": 104,
+        "fp": 46,
+        "fn": 64,
+        "precision": 0.6933333333333334,
+        "recall": 0.6190476190476191,
+        "f1": 0.6540880503144654
+      }
+    },
+    "f1_intervals": {
+      "aspect_sentiment": {
+        "low": 0.7034482758620689,
+        "high": 0.8092485549132948,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      },
+      "joint_evidence": {
+        "low": 0.5973154362416108,
+        "high": 0.7076923076923077,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      }
+    },
+    "unambiguous_sensitivity": {
+      "reviews": 60,
+      "metrics": {
+        "aspect": {
+          "tp": 118,
+          "fp": 26,
+          "fn": 43,
+          "precision": 0.8194444444444444,
+          "recall": 0.7329192546583851,
+          "f1": 0.7737704918032787
+        },
+        "aspect_sentiment": {
+          "tp": 118,
+          "fp": 28,
+          "fn": 46,
+          "precision": 0.8082191780821918,
+          "recall": 0.7195121951219512,
+          "f1": 0.7612903225806451
+        },
+        "joint_evidence": {
+          "tp": 104,
+          "fp": 46,
+          "fn": 64,
+          "precision": 0.6933333333333334,
+          "recall": 0.6190476190476191,
+          "f1": 0.6540880503144654
+        }
+      }
+    },
+    "by_equipment_group": {
+      "snowboard": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 10,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.8333333333333334,
+            "recall": 0.7142857142857143,
+            "f1": 0.7692307692307693
+          },
+          "aspect_sentiment": {
+            "tp": 10,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.8333333333333334,
+            "recall": 0.7142857142857143,
+            "f1": 0.7692307692307693
+          },
+          "joint_evidence": {
+            "tp": 9,
+            "fp": 4,
+            "fn": 6,
+            "precision": 0.6923076923076923,
+            "recall": 0.6,
+            "f1": 0.6428571428571429
+          }
+        }
+      },
+      "treadmill": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 15,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.8823529411764706,
+            "recall": 0.8333333333333334,
+            "f1": 0.8571428571428571
+          },
+          "aspect_sentiment": {
+            "tp": 15,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.8823529411764706,
+            "recall": 0.7894736842105263,
+            "f1": 0.8333333333333334
+          },
+          "joint_evidence": {
+            "tp": 12,
+            "fp": 6,
+            "fn": 8,
+            "precision": 0.6666666666666666,
+            "recall": 0.6,
+            "f1": 0.631578947368421
+          }
+        }
+      },
+      "elliptical": {
+        "reviews": 9,
+        "metrics": {
+          "aspect": {
+            "tp": 25,
+            "fp": 4,
+            "fn": 7,
+            "precision": 0.8620689655172413,
+            "recall": 0.78125,
+            "f1": 0.819672131147541
+          },
+          "aspect_sentiment": {
+            "tp": 25,
+            "fp": 4,
+            "fn": 8,
+            "precision": 0.8620689655172413,
+            "recall": 0.7575757575757576,
+            "f1": 0.8064516129032258
+          },
+          "joint_evidence": {
+            "tp": 21,
+            "fp": 8,
+            "fn": 13,
+            "precision": 0.7241379310344828,
+            "recall": 0.6176470588235294,
+            "f1": 0.6666666666666666
+          }
+        }
+      },
+      "basketball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 10,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.7692307692307693,
+            "recall": 0.7692307692307693,
+            "f1": 0.7692307692307693
+          },
+          "aspect_sentiment": {
+            "tp": 10,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.7692307692307693,
+            "recall": 0.7692307692307693,
+            "f1": 0.7692307692307693
+          },
+          "joint_evidence": {
+            "tp": 10,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.7692307692307693,
+            "recall": 0.7692307692307693,
+            "f1": 0.7692307692307693
+          }
+        }
+      },
+      "volleyball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 9,
+            "fp": 3,
+            "fn": 6,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666
+          },
+          "aspect_sentiment": {
+            "tp": 9,
+            "fp": 3,
+            "fn": 6,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666
+          },
+          "joint_evidence": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 8,
+            "precision": 0.5833333333333334,
+            "recall": 0.4666666666666667,
+            "f1": 0.5185185185185185
+          }
+        }
+      },
+      "table_tennis_racket": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 6,
+            "precision": 0.6,
+            "recall": 0.3333333333333333,
+            "f1": 0.42857142857142855
+          },
+          "aspect_sentiment": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 6,
+            "precision": 0.6,
+            "recall": 0.3333333333333333,
+            "f1": 0.42857142857142855
+          },
+          "joint_evidence": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 7,
+            "precision": 0.6,
+            "recall": 0.3,
+            "f1": 0.4
+          }
+        }
+      },
+      "tennis_racket": {
+        "reviews": 4,
+        "metrics": {
+          "aspect": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286
+          },
+          "aspect_sentiment": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286
+          },
+          "joint_evidence": {
+            "tp": 12,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.8571428571428571,
+            "recall": 0.8,
+            "f1": 0.8275862068965517
+          }
+        }
+      },
+      "sports_apparel": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 14,
+            "fp": 3,
+            "fn": 4,
+            "precision": 0.8235294117647058,
+            "recall": 0.7777777777777778,
+            "f1": 0.8
+          },
+          "aspect_sentiment": {
+            "tp": 14,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.7368421052631579,
+            "recall": 0.7777777777777778,
+            "f1": 0.7567567567567568
+          },
+          "joint_evidence": {
+            "tp": 13,
+            "fp": 7,
+            "fn": 5,
+            "precision": 0.65,
+            "recall": 0.7222222222222222,
+            "f1": 0.6842105263157895
+          }
+        }
+      },
+      "bicycle": {
+        "reviews": 5,
+        "metrics": {
+          "aspect": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.8,
+            "recall": 0.6666666666666666,
+            "f1": 0.7272727272727273
+          },
+          "aspect_sentiment": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.8,
+            "recall": 0.6666666666666666,
+            "f1": 0.7272727272727273
+          },
+          "joint_evidence": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.8,
+            "recall": 0.6666666666666666,
+            "f1": 0.7272727272727273
+          }
+        }
+      },
+      "badminton_racket": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666
+          },
+          "aspect_sentiment": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666
+          },
+          "joint_evidence": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444
+          }
+        }
+      },
+      "exercise_bike": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 8,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727273
+          },
+          "aspect_sentiment": {
+            "tp": 8,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.7272727272727273,
+            "f1": 0.6956521739130435
+          },
+          "joint_evidence": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.5833333333333334,
+            "recall": 0.6363636363636364,
+            "f1": 0.6086956521739131
+          }
+        }
+      }
+    },
+    "conditional_sentiment": {
+      "accuracy": 1.0,
+      "matched": 104,
+      "gold_mentions": 168,
+      "confusion": {
+        "positive": {
+          "positive": 68,
+          "negative": 0,
+          "neutral": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 36,
+          "neutral": 0
+        },
+        "neutral": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0
+        }
+      },
+      "meaning": "Conditional on correctly named property and overlapping evidence; not end-to-end accuracy"
+    },
+    "conditional_product_scope": {
+      "accuracy": null,
+      "matched": 0,
+      "gold_occurrences": 167,
+      "confusion": {
+        "current": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "other": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "unclear": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        }
+      },
+      "meaning": "Only annotated occurrences aligned to a proposed span; missing spans penalized by end-to-end recall"
+    },
+    "grouping": {
+      "tp": 25,
+      "fp": 9,
+      "fn": 42,
+      "precision": 0.7352941176470589,
+      "recall": 0.373134328358209,
+      "f1": 0.49504950495049505,
+      "gold_mentions_matched": 127,
+      "gold_mentions": 168,
+      "meaning": "Cross-review pairs within each product; missing gold pairs count as FN; unmatched hallucinations covered by main metrics"
+    },
+    "topic_scores": {
+      "mae": null,
+      "matched_topics": 0,
+      "gold_topics": 116,
+      "comparison": [],
+      "meaning": "Matched, uniquely named topics only; report coverage alongside MAE"
+    },
+    "technical_grounding": {
+      "exact_source_mentions": 150,
+      "predicted_mentions": 150,
+      "rate": 1.0,
+      "nonempty_conclusions": 0,
+      "semantic_conclusion_accuracy_measured": false
+    },
+    "review_errors": 37,
+    "by_product": {
+      "B000JJZLQU": {
+        "aspect": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1": 0.7692307692307693
+        },
+        "aspect_sentiment": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1": 0.7692307692307693
+        },
+        "joint_evidence": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 6,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "f1": 0.6428571428571429
+        }
+      },
+      "B01MRNXXYQ": {
+        "aspect": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.8823529411764706,
+          "recall": 0.8333333333333334,
+          "f1": 0.8571428571428571
+        },
+        "aspect_sentiment": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8823529411764706,
+          "recall": 0.7894736842105263,
+          "f1": 0.8333333333333334
+        },
+        "joint_evidence": {
+          "tp": 12,
+          "fp": 6,
+          "fn": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "f1": 0.631578947368421
+        }
+      },
+      "B0BZGXMC87": {
+        "aspect": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 6,
+          "precision": 0.8888888888888888,
+          "recall": 0.7272727272727273,
+          "f1": 0.8
+        },
+        "aspect_sentiment": {
+          "tp": 16,
+          "fp": 2,
+          "fn": 7,
+          "precision": 0.8888888888888888,
+          "recall": 0.6956521739130435,
+          "f1": 0.7804878048780488
+        },
+        "joint_evidence": {
+          "tp": 13,
+          "fp": 5,
+          "fn": 11,
+          "precision": 0.7222222222222222,
+          "recall": 0.5416666666666666,
+          "f1": 0.6190476190476191
+        }
+      },
+      "B000IXWWIC": {
+        "aspect": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.7692307692307693,
+          "recall": 0.7692307692307693,
+          "f1": 0.7692307692307693
+        },
+        "aspect_sentiment": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.7692307692307693,
+          "recall": 0.7692307692307693,
+          "f1": 0.7692307692307693
+        },
+        "joint_evidence": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.7692307692307693,
+          "recall": 0.7692307692307693,
+          "f1": 0.7692307692307693
+        }
+      },
+      "B008AQO5ZM": {
+        "aspect": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 6,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        "aspect_sentiment": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 6,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        "joint_evidence": {
+          "tp": 7,
+          "fp": 5,
+          "fn": 8,
+          "precision": 0.5833333333333334,
+          "recall": 0.4666666666666667,
+          "f1": 0.5185185185185185
+        }
+      },
+      "B079LV4ZY4": {
+        "aspect": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 6,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "f1": 0.42857142857142855
+        },
+        "aspect_sentiment": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 6,
+          "precision": 0.6,
+          "recall": 0.3333333333333333,
+          "f1": 0.42857142857142855
+        },
+        "joint_evidence": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 7,
+          "precision": 0.6,
+          "recall": 0.3,
+          "f1": 0.4
+        }
+      },
+      "B08WMMNZF8": {
+        "aspect": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286
+        },
+        "aspect_sentiment": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286
+        },
+        "joint_evidence": {
+          "tp": 12,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.8571428571428571,
+          "recall": 0.8,
+          "f1": 0.8275862068965517
+        }
+      },
+      "B09N36PP5B": {
+        "aspect": {
+          "tp": 14,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.8235294117647058,
+          "recall": 0.7777777777777778,
+          "f1": 0.8
+        },
+        "aspect_sentiment": {
+          "tp": 14,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.7368421052631579,
+          "recall": 0.7777777777777778,
+          "f1": 0.7567567567567568
+        },
+        "joint_evidence": {
+          "tp": 13,
+          "fp": 7,
+          "fn": 5,
+          "precision": 0.65,
+          "recall": 0.7222222222222222,
+          "f1": 0.6842105263157895
+        }
+      },
+      "B0B2NQMCXM": {
+        "aspect": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "aspect_sentiment": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "joint_evidence": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        }
+      },
+      "B00JR7UFWU": {
+        "aspect": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        "aspect_sentiment": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        "joint_evidence": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444444
+        }
+      },
+      "B013OWDR3C": {
+        "aspect": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727273
+        },
+        "aspect_sentiment": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.7272727272727273,
+          "f1": 0.6956521739130435
+        },
+        "joint_evidence": {
+          "tp": 7,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.5833333333333334,
+          "recall": 0.6363636363636364,
+          "f1": 0.6086956521739131
+        }
+      },
+      "B017WDR7CG": {
+        "aspect": {
+          "tp": 9,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428571
+        },
+        "aspect_sentiment": {
+          "tp": 9,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428571
+        },
+        "joint_evidence": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 2,
+          "precision": 0.7272727272727273,
+          "recall": 0.8,
+          "f1": 0.7619047619047619
+        }
+      }
+    },
+    "limits": [
+      "AI labels can be wrong; CI does not cover reference bias",
+      "Aliases and annotation granularity were frozen before inference",
+      "Evidence metric uses strict span IoU>=0.5; valid alternative boundaries can be penalized",
+      "Aspect/polarity pair F1 alone does not certify correct evidence or referent; also inspect joint F1 and scope",
+      "Short/medium reviews; five reviews/product; no guarantee for all future products",
+      "No training or activation in this notebook"
+    ]
+  },
+  "original_fine_properties": {
+    "reference_type": "Source-first AI reference, not independent human gold",
+    "reviews": 60,
+    "products": 12,
+    "statuses": {
+      "done": 60
+    },
+    "metrics": {
+      "aspect": {
+        "tp": 85,
+        "fp": 65,
+        "fn": 83,
+        "precision": 0.5666666666666667,
+        "recall": 0.5059523809523809,
+        "f1": 0.5345911949685535
+      },
+      "aspect_sentiment": {
+        "tp": 85,
+        "fp": 65,
+        "fn": 84,
+        "precision": 0.5666666666666667,
+        "recall": 0.5029585798816568,
+        "f1": 0.5329153605015674
+      },
+      "joint_evidence": {
+        "tp": 78,
+        "fp": 72,
+        "fn": 92,
+        "precision": 0.52,
+        "recall": 0.4588235294117647,
+        "f1": 0.4875
+      }
+    },
+    "exact_names_no_aliases": {
+      "aspect": {
+        "tp": 85,
+        "fp": 65,
+        "fn": 83,
+        "precision": 0.5666666666666667,
+        "recall": 0.5059523809523809,
+        "f1": 0.5345911949685535
+      },
+      "aspect_sentiment": {
+        "tp": 85,
+        "fp": 65,
+        "fn": 84,
+        "precision": 0.5666666666666667,
+        "recall": 0.5029585798816568,
+        "f1": 0.5329153605015674
+      },
+      "joint_evidence": {
+        "tp": 78,
+        "fp": 72,
+        "fn": 92,
+        "precision": 0.52,
+        "recall": 0.4588235294117647,
+        "f1": 0.4875
+      }
+    },
+    "f1_intervals": {
+      "aspect_sentiment": {
+        "low": 0.4728682170542636,
+        "high": 0.5863013698630137,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      },
+      "joint_evidence": {
+        "low": 0.41590214067278286,
+        "high": 0.5529411764705883,
+        "method": "95% product-cluster bootstrap; sampling uncertainty, not annotation validity",
+        "resamples": 1000
+      }
+    },
+    "unambiguous_sensitivity": {
+      "reviews": 60,
+      "metrics": {
+        "aspect": {
+          "tp": 85,
+          "fp": 65,
+          "fn": 83,
+          "precision": 0.5666666666666667,
+          "recall": 0.5059523809523809,
+          "f1": 0.5345911949685535
+        },
+        "aspect_sentiment": {
+          "tp": 85,
+          "fp": 65,
+          "fn": 84,
+          "precision": 0.5666666666666667,
+          "recall": 0.5029585798816568,
+          "f1": 0.5329153605015674
+        },
+        "joint_evidence": {
+          "tp": 78,
+          "fp": 72,
+          "fn": 92,
+          "precision": 0.52,
+          "recall": 0.4588235294117647,
+          "f1": 0.4875
+        }
+      }
+    },
+    "by_equipment_group": {
+      "snowboard": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 7,
+            "fp": 6,
+            "fn": 8,
+            "precision": 0.5384615384615384,
+            "recall": 0.4666666666666667,
+            "f1": 0.5
+          },
+          "aspect_sentiment": {
+            "tp": 7,
+            "fp": 6,
+            "fn": 8,
+            "precision": 0.5384615384615384,
+            "recall": 0.4666666666666667,
+            "f1": 0.5
+          },
+          "joint_evidence": {
+            "tp": 7,
+            "fp": 6,
+            "fn": 8,
+            "precision": 0.5384615384615384,
+            "recall": 0.4666666666666667,
+            "f1": 0.5
+          }
+        }
+      },
+      "treadmill": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 10,
+            "fp": 8,
+            "fn": 11,
+            "precision": 0.5555555555555556,
+            "recall": 0.47619047619047616,
+            "f1": 0.5128205128205128
+          },
+          "aspect_sentiment": {
+            "tp": 10,
+            "fp": 8,
+            "fn": 11,
+            "precision": 0.5555555555555556,
+            "recall": 0.47619047619047616,
+            "f1": 0.5128205128205128
+          },
+          "joint_evidence": {
+            "tp": 7,
+            "fp": 11,
+            "fn": 14,
+            "precision": 0.3888888888888889,
+            "recall": 0.3333333333333333,
+            "f1": 0.358974358974359
+          }
+        }
+      },
+      "elliptical": {
+        "reviews": 9,
+        "metrics": {
+          "aspect": {
+            "tp": 17,
+            "fp": 12,
+            "fn": 15,
+            "precision": 0.5862068965517241,
+            "recall": 0.53125,
+            "f1": 0.5573770491803278
+          },
+          "aspect_sentiment": {
+            "tp": 17,
+            "fp": 12,
+            "fn": 16,
+            "precision": 0.5862068965517241,
+            "recall": 0.5151515151515151,
+            "f1": 0.5483870967741935
+          },
+          "joint_evidence": {
+            "tp": 15,
+            "fp": 14,
+            "fn": 19,
+            "precision": 0.5172413793103449,
+            "recall": 0.4411764705882353,
+            "f1": 0.47619047619047616
+          }
+        }
+      },
+      "basketball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 9,
+            "fp": 4,
+            "fn": 4,
+            "precision": 0.6923076923076923,
+            "recall": 0.6923076923076923,
+            "f1": 0.6923076923076923
+          },
+          "aspect_sentiment": {
+            "tp": 9,
+            "fp": 4,
+            "fn": 4,
+            "precision": 0.6923076923076923,
+            "recall": 0.6923076923076923,
+            "f1": 0.6923076923076923
+          },
+          "joint_evidence": {
+            "tp": 9,
+            "fp": 4,
+            "fn": 4,
+            "precision": 0.6923076923076923,
+            "recall": 0.6923076923076923,
+            "f1": 0.6923076923076923
+          }
+        }
+      },
+      "volleyball": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 5,
+            "fp": 7,
+            "fn": 10,
+            "precision": 0.4166666666666667,
+            "recall": 0.3333333333333333,
+            "f1": 0.37037037037037035
+          },
+          "aspect_sentiment": {
+            "tp": 5,
+            "fp": 7,
+            "fn": 10,
+            "precision": 0.4166666666666667,
+            "recall": 0.3333333333333333,
+            "f1": 0.37037037037037035
+          },
+          "joint_evidence": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 11,
+            "precision": 0.3333333333333333,
+            "recall": 0.26666666666666666,
+            "f1": 0.2962962962962963
+          }
+        }
+      },
+      "table_tennis_racket": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 9,
+            "precision": 0.4,
+            "recall": 0.18181818181818182,
+            "f1": 0.25
+          },
+          "aspect_sentiment": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 9,
+            "precision": 0.4,
+            "recall": 0.18181818181818182,
+            "f1": 0.25
+          },
+          "joint_evidence": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 9,
+            "precision": 0.4,
+            "recall": 0.18181818181818182,
+            "f1": 0.25
+          }
+        }
+      },
+      "tennis_racket": {
+        "reviews": 4,
+        "metrics": {
+          "aspect": {
+            "tp": 8,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.5714285714285714,
+            "recall": 0.5333333333333333,
+            "f1": 0.5517241379310345
+          },
+          "aspect_sentiment": {
+            "tp": 8,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.5714285714285714,
+            "recall": 0.5333333333333333,
+            "f1": 0.5517241379310345
+          },
+          "joint_evidence": {
+            "tp": 8,
+            "fp": 6,
+            "fn": 7,
+            "precision": 0.5714285714285714,
+            "recall": 0.5333333333333333,
+            "f1": 0.5517241379310345
+          }
+        }
+      },
+      "sports_apparel": {
+        "reviews": 6,
+        "metrics": {
+          "aspect": {
+            "tp": 12,
+            "fp": 8,
+            "fn": 6,
+            "precision": 0.6,
+            "recall": 0.6666666666666666,
+            "f1": 0.631578947368421
+          },
+          "aspect_sentiment": {
+            "tp": 12,
+            "fp": 8,
+            "fn": 6,
+            "precision": 0.6,
+            "recall": 0.6666666666666666,
+            "f1": 0.631578947368421
+          },
+          "joint_evidence": {
+            "tp": 11,
+            "fp": 9,
+            "fn": 7,
+            "precision": 0.55,
+            "recall": 0.6111111111111112,
+            "f1": 0.5789473684210527
+          }
+        }
+      },
+      "bicycle": {
+        "reviews": 5,
+        "metrics": {
+          "aspect": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 5,
+            "precision": 0.7,
+            "recall": 0.5833333333333334,
+            "f1": 0.6363636363636364
+          },
+          "aspect_sentiment": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 5,
+            "precision": 0.7,
+            "recall": 0.5833333333333334,
+            "f1": 0.6363636363636364
+          },
+          "joint_evidence": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 5,
+            "precision": 0.7,
+            "recall": 0.5833333333333334,
+            "f1": 0.6363636363636364
+          }
+        }
+      },
+      "badminton_racket": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444
+          },
+          "aspect_sentiment": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444
+          },
+          "joint_evidence": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444
+          }
+        }
+      },
+      "exercise_bike": {
+        "reviews": 3,
+        "metrics": {
+          "aspect": {
+            "tp": 6,
+            "fp": 6,
+            "fn": 5,
+            "precision": 0.5,
+            "recall": 0.5454545454545454,
+            "f1": 0.5217391304347826
+          },
+          "aspect_sentiment": {
+            "tp": 6,
+            "fp": 6,
+            "fn": 5,
+            "precision": 0.5,
+            "recall": 0.5454545454545454,
+            "f1": 0.5217391304347826
+          },
+          "joint_evidence": {
+            "tp": 6,
+            "fp": 6,
+            "fn": 5,
+            "precision": 0.5,
+            "recall": 0.5454545454545454,
+            "f1": 0.5217391304347826
+          }
+        }
+      }
+    },
+    "conditional_sentiment": {
+      "accuracy": 1.0,
+      "matched": 78,
+      "gold_mentions": 170,
+      "confusion": {
+        "positive": {
+          "positive": 50,
+          "negative": 0,
+          "neutral": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 27,
+          "neutral": 0
+        },
+        "neutral": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1
+        }
+      },
+      "meaning": "Conditional on correctly named property and overlapping evidence; not end-to-end accuracy"
+    },
+    "conditional_product_scope": {
+      "accuracy": null,
+      "matched": 0,
+      "gold_occurrences": 167,
+      "confusion": {
+        "current": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "other": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        },
+        "unclear": {
+          "current": 0,
+          "other": 0,
+          "unclear": 0
+        }
+      },
+      "meaning": "Only annotated occurrences aligned to a proposed span; missing spans penalized by end-to-end recall"
+    },
+    "grouping": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold_mentions_matched": 0,
+      "gold_mentions": 170,
+      "meaning": "No fine-property resolver in this new task; report original fine pair/joint F1, not this placeholder grouping value.",
+      "not_measured": true
+    },
+    "topic_scores": {
+      "mae": null,
+      "matched_topics": 0,
+      "gold_topics": 134,
+      "comparison": [],
+      "meaning": "Matched, uniquely named topics only; report coverage alongside MAE"
+    },
+    "technical_grounding": {
+      "exact_source_mentions": 150,
+      "predicted_mentions": 150,
+      "rate": 1.0,
+      "nonempty_conclusions": 0,
+      "semantic_conclusion_accuracy_measured": false
+    },
+    "review_errors": 47,
+    "by_product": {
+      "B000JJZLQU": {
+        "aspect": {
+          "tp": 7,
+          "fp": 6,
+          "fn": 8,
+          "precision": 0.5384615384615384,
+          "recall": 0.4666666666666667,
+          "f1": 0.5
+        },
+        "aspect_sentiment": {
+          "tp": 7,
+          "fp": 6,
+          "fn": 8,
+          "precision": 0.5384615384615384,
+          "recall": 0.4666666666666667,
+          "f1": 0.5
+        },
+        "joint_evidence": {
+          "tp": 7,
+          "fp": 6,
+          "fn": 8,
+          "precision": 0.5384615384615384,
+          "recall": 0.4666666666666667,
+          "f1": 0.5
+        }
+      },
+      "B01MRNXXYQ": {
+        "aspect": {
+          "tp": 10,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.5555555555555556,
+          "recall": 0.47619047619047616,
+          "f1": 0.5128205128205128
+        },
+        "aspect_sentiment": {
+          "tp": 10,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.5555555555555556,
+          "recall": 0.47619047619047616,
+          "f1": 0.5128205128205128
+        },
+        "joint_evidence": {
+          "tp": 7,
+          "fp": 11,
+          "fn": 14,
+          "precision": 0.3888888888888889,
+          "recall": 0.3333333333333333,
+          "f1": 0.358974358974359
+        }
+      },
+      "B0BZGXMC87": {
+        "aspect": {
+          "tp": 10,
+          "fp": 8,
+          "fn": 12,
+          "precision": 0.5555555555555556,
+          "recall": 0.45454545454545453,
+          "f1": 0.5
+        },
+        "aspect_sentiment": {
+          "tp": 10,
+          "fp": 8,
+          "fn": 13,
+          "precision": 0.5555555555555556,
+          "recall": 0.43478260869565216,
+          "f1": 0.4878048780487805
+        },
+        "joint_evidence": {
+          "tp": 9,
+          "fp": 9,
+          "fn": 15,
+          "precision": 0.5,
+          "recall": 0.375,
+          "f1": 0.42857142857142855
+        }
+      },
+      "B000IXWWIC": {
+        "aspect": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.6923076923076923,
+          "recall": 0.6923076923076923,
+          "f1": 0.6923076923076923
+        },
+        "aspect_sentiment": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.6923076923076923,
+          "recall": 0.6923076923076923,
+          "f1": 0.6923076923076923
+        },
+        "joint_evidence": {
+          "tp": 9,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.6923076923076923,
+          "recall": 0.6923076923076923,
+          "f1": 0.6923076923076923
+        }
+      },
+      "B008AQO5ZM": {
+        "aspect": {
+          "tp": 5,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.4166666666666667,
+          "recall": 0.3333333333333333,
+          "f1": 0.37037037037037035
+        },
+        "aspect_sentiment": {
+          "tp": 5,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.4166666666666667,
+          "recall": 0.3333333333333333,
+          "f1": 0.37037037037037035
+        },
+        "joint_evidence": {
+          "tp": 4,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.3333333333333333,
+          "recall": 0.26666666666666666,
+          "f1": 0.2962962962962963
+        }
+      },
+      "B079LV4ZY4": {
+        "aspect": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 9,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "f1": 0.25
+        },
+        "aspect_sentiment": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 9,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "f1": 0.25
+        },
+        "joint_evidence": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 9,
+          "precision": 0.4,
+          "recall": 0.18181818181818182,
+          "f1": 0.25
+        }
+      },
+      "B08WMMNZF8": {
+        "aspect": {
+          "tp": 8,
+          "fp": 6,
+          "fn": 7,
+          "precision": 0.5714285714285714,
+          "recall": 0.5333333333333333,
+          "f1": 0.5517241379310345
+        },
+        "aspect_sentiment": {
+          "tp": 8,
+          "fp": 6,
+          "fn": 7,
+          "precision": 0.5714285714285714,
+          "recall": 0.5333333333333333,
+          "f1": 0.5517241379310345
+        },
+        "joint_evidence": {
+          "tp": 8,
+          "fp": 6,
+          "fn": 7,
+          "precision": 0.5714285714285714,
+          "recall": 0.5333333333333333,
+          "f1": 0.5517241379310345
+        }
+      },
+      "B09N36PP5B": {
+        "aspect": {
+          "tp": 12,
+          "fp": 8,
+          "fn": 6,
+          "precision": 0.6,
+          "recall": 0.6666666666666666,
+          "f1": 0.631578947368421
+        },
+        "aspect_sentiment": {
+          "tp": 12,
+          "fp": 8,
+          "fn": 6,
+          "precision": 0.6,
+          "recall": 0.6666666666666666,
+          "f1": 0.631578947368421
+        },
+        "joint_evidence": {
+          "tp": 11,
+          "fp": 9,
+          "fn": 7,
+          "precision": 0.55,
+          "recall": 0.6111111111111112,
+          "f1": 0.5789473684210527
+        }
+      },
+      "B0B2NQMCXM": {
+        "aspect": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.7,
+          "recall": 0.5833333333333334,
+          "f1": 0.6363636363636364
+        },
+        "aspect_sentiment": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.7,
+          "recall": 0.5833333333333334,
+          "f1": 0.6363636363636364
+        },
+        "joint_evidence": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.7,
+          "recall": 0.5833333333333334,
+          "f1": 0.6363636363636364
+        }
+      },
+      "B00JR7UFWU": {
+        "aspect": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444444
+        },
+        "aspect_sentiment": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444444
+        },
+        "joint_evidence": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444444
+        }
+      },
+      "B013OWDR3C": {
+        "aspect": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.5,
+          "recall": 0.5454545454545454,
+          "f1": 0.5217391304347826
+        },
+        "aspect_sentiment": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.5,
+          "recall": 0.5454545454545454,
+          "f1": 0.5217391304347826
+        },
+        "joint_evidence": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.5,
+          "recall": 0.5454545454545454,
+          "f1": 0.5217391304347826
+        }
+      },
+      "B017WDR7CG": {
+        "aspect": {
+          "tp": 7,
+          "fp": 4,
+          "fn": 3,
+          "precision": 0.6363636363636364,
+          "recall": 0.7,
+          "f1": 0.6666666666666666
+        },
+        "aspect_sentiment": {
+          "tp": 7,
+          "fp": 4,
+          "fn": 3,
+          "precision": 0.6363636363636364,
+          "recall": 0.7,
+          "f1": 0.6666666666666666
+        },
+        "joint_evidence": {
+          "tp": 6,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.5454545454545454,
+          "recall": 0.6,
+          "f1": 0.5714285714285714
+        }
+      }
+    },
+    "limits": [
+      "AI labels can be wrong; CI does not cover reference bias",
+      "Aliases and annotation granularity were frozen before inference",
+      "Evidence metric uses strict span IoU>=0.5; valid alternative boundaries can be penalized",
+      "Aspect/polarity pair F1 alone does not certify correct evidence or referent; also inspect joint F1 and scope",
+      "Short/medium reviews; five reviews/product; no guarantee for all future products",
+      "No training or activation in this notebook"
+    ]
+  },
+  "coarse_task_declared_separately": true,
+  "reference_role": "consumed_development_AI",
+  "test_read": false
+}

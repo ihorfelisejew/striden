@@ -1,0 +1,44 @@
+[
+  {
+    "shots": 0,
+    "stable_joint_f1": 0.6624605678233438,
+    "fine_joint_f1": 0.4890282131661442,
+    "stable_pair_f1": 0.7637540453074434,
+    "fine_pair_f1": 0.5345911949685535,
+    "valid_fraction": 1.0,
+    "total_generation_seconds": 820.9644550999992,
+    "mean_input_tokens": 1253.1,
+    "peak_cuda_allocated_bytes": 3682041856,
+    "peak_memory_scope": "Current invocation; cached rows were not regenerated",
+    "stable_gain_pp": 0.0,
+    "fine_gain_pp": 0.0
+  },
+  {
+    "shots": 1,
+    "stable_joint_f1": 0.627831715210356,
+    "fine_joint_f1": 0.48231511254019294,
+    "stable_pair_f1": 0.717607973421927,
+    "fine_pair_f1": 0.5096774193548387,
+    "valid_fraction": 0.9833333333333333,
+    "total_generation_seconds": 868.8853100000015,
+    "mean_input_tokens": 1336.1,
+    "peak_cuda_allocated_bytes": 3773740032,
+    "peak_memory_scope": "Current invocation; cached rows were not regenerated",
+    "stable_gain_pp": -3.462885261298787,
+    "fine_gain_pp": -0.6713100625951263
+  },
+  {
+    "shots": 3,
+    "stable_joint_f1": 0.6129032258064516,
+    "fine_joint_f1": 0.4423076923076923,
+    "stable_pair_f1": 0.7128712871287128,
+    "fine_pair_f1": 0.48231511254019294,
+    "valid_fraction": 0.9833333333333333,
+    "total_generation_seconds": 1665.3605609000033,
+    "mean_input_tokens": 1594.1,
+    "peak_cuda_allocated_bytes": 4068183040,
+    "peak_memory_scope": "Current invocation; cached rows were not regenerated",
+    "stable_gain_pp": -4.955734201689221,
+    "fine_gain_pp": -4.672052085845191
+  }
+]
